@@ -50,7 +50,8 @@
   let filtro = { modo: "", categoria: "", dificuldade: "" };
   let chute = null;      // número mostrado no modo "mais ou menos"
   let atual = null;      // carta na tela, ou null no fim do baralho
-  let revelada = false;
+  let revelada = false;  // o verso está à mostra
+  let respondida = false; // a resposta desta carta já foi vista: não aceita mais palpite
   let marcas = {};       // id da carta -> { marca: "ruim" | "erro", data }
 
   /* localStorage pode estar bloqueado (modo privado): o jogo segue sem guardar. */
@@ -99,8 +100,10 @@
     el.verso.inert = !virada;
     el.frente.setAttribute("aria-hidden", String(virada));
     el.verso.setAttribute("aria-hidden", String(!virada));
-    el.revelar.disabled = virada || !atual;
-    for (const b of document.querySelectorAll(".palpite-btn")) b.disabled = virada || !atual;
+    if (virada) respondida = true;
+    el.revelar.disabled = !atual;
+    el.revelar.textContent = virada ? "Ver pergunta" : "Revelar";
+    for (const b of document.querySelectorAll(".palpite-btn")) b.disabled = respondida || !atual;
   }
 
   /* Número errado de propósito, para cima ou para baixo com a mesma chance */
@@ -167,8 +170,8 @@
     mostrarChute(c);
     for (const b of document.querySelectorAll(".palpite-btn")) b.classList.remove("escolhido");
     el.vTrecho.parentElement.open = false;
-    el.revelar.textContent = "Revelar";
     el.proxima.textContent = "Próxima";
+    respondida = false;
     mostrarFace(false);
     atualizarMarcas();
     atualizarContador();
@@ -248,8 +251,13 @@
     else sortear();
   }
 
+  /* botão e espaço: vira a carta para um lado ou para o outro */
+  function virar() {
+    if (atual) mostrarFace(!revelada);
+  }
+
   function revelar(palpite) {
-    if (!atual || revelada) return;
+    if (!atual || respondida) return;
     if (palpite && atual.tipo === "verdadeiro_ou_falso") {
       const certo = palpite.toLowerCase() === String(atual.resposta).trim().toLowerCase();
       el.vPalpite.hidden = false;
@@ -263,7 +271,7 @@
   }
 
   function revelarLado(lado) {
-    if (!atual || revelada || chute === null) return;
+    if (!atual || respondida || chute === null) return;
     const certo = (atual.valor > chute ? "mais" : "menos") === lado;
     el.vPalpite.hidden = false;
     el.vPalpite.className = "palpite " + (certo ? "acertou" : "errou");
@@ -342,12 +350,12 @@
       ev.preventDefault();
       proxima();
     } else if (ev.key === " " || ev.code === "Space") {
-      /* espaço em outro botão ou link faz o que ele diz; no resto, revela */
+      /* espaço em outro botão ou link faz o que ele diz; no resto, vira a carta */
       if (tag === "BUTTON" || tag === "A") {
         if (alvo !== el.revelar) return;
       }
       ev.preventDefault();
-      if (!ev.repeat) revelar();
+      if (!ev.repeat) virar();
     }
   }
 
@@ -396,7 +404,7 @@
     }
     el.fCat.addEventListener("change", () => { filtro.categoria = el.fCat.value; gravarFiltro(); sortear(); });
     el.fDif.addEventListener("change", () => { filtro.dificuldade = el.fDif.value; gravarFiltro(); sortear(); });
-    el.revelar.addEventListener("click", () => revelar());
+    el.revelar.addEventListener("click", virar);
     el.proxima.addEventListener("click", proxima);
     for (const b of el.palpites.querySelectorAll("button")) {
       b.addEventListener("click", () => revelar(b.dataset.palpite));

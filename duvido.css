@@ -1,0 +1,24 @@
+[hidden] { display: none !important; }
+.bloco { display: flex; flex-direction: column; gap: 1rem; }
+.bloco p { margin: 0; }
+fieldset { border: 2px solid var(--borda); border-radius: 14px; padding: 0.75rem 1rem 1rem; margin: 0; min-width: 0; }
+legend { padding: 0 0.5rem; font-weight: 700; }
+.jogador { display: flex; gap: 0.5rem; margin-bottom: 0.5rem; }
+.jogador input, #valor {
+  flex: 1; min-width: 0; width: 100%; min-height: 48px; padding: 0 0.75rem; font: inherit;
+  border: 2px solid var(--borda); border-radius: 12px; background: var(--papel); color: var(--tinta);
+}
+.temas { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0 0.75rem; }
+.temas label { display: flex; align-items: center; gap: 0.5rem; min-height: 48px; cursor: pointer; }
+.temas input { width: 1.4rem; height: 1.4rem; flex: none; accent-color: var(--destaque); }
+.aviso { margin: 0; color: #fecaca; font-weight: 700; }
+.aviso:empty { display: none; }
+.carta-numero { transform: none; min-height: 11rem; }
+.numero { margin: 0; font-size: 3.5rem; font-weight: 800; line-height: 1.1; overflow-wrap: anywhere; }
+.carta-numero .explicacao, .carta-numero .palpite { margin: 0.5rem 0 0; }
+.ultimo { margin: 0; color: var(--texto-suave); }
+.vez { font-size: 1.25rem; font-weight: 700; }
+#valor { font-size: 1.75rem; min-height: 60px; font-weight: 700; }
+.titulo-placar { font-size: 1.1rem; margin: 1.5rem 0 0.25rem; }
+.placar { list-style: none; margin: 0 0 1rem; padding: 0; }
+.placar li { display: flex; justify-content: space-between; padding: 0.5rem 0; border-bottom: 1px solid var(--borda); }

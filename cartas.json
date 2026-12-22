@@ -1,17 +1,17 @@
 {
  "gerado_em": "2026-12-22",
  "corte_surpresa": 3,
- "total": 307,
+ "total": 326,
  "por_categoria": {
   "animais_e_plantas": 43,
-  "arte_e_cultura": 45,
-  "ciencia_e_tecnologia": 41,
+  "arte_e_cultura": 48,
+  "ciencia_e_tecnologia": 43,
   "comida_e_bebida": 9,
-  "corpo_e_saude": 29,
-  "espaco": 14,
+  "corpo_e_saude": 30,
+  "espaco": 19,
   "esporte": 17,
-  "geografia": 25,
-  "historia": 66,
+  "geografia": 29,
+  "historia": 70,
   "palavras_e_nomes": 18
  },
  "cartas": [
@@ -29,7 +29,9 @@
    "trecho_fonte": "Larisa Latynina and Polina Astakhova each competed for the Soviet Union in 1956, 1960, and 1964. […] Latynina has the most medals of any female athlete in Olympic history, with 18. […] She won six medals in each Olympic Games that she competed in, winning the individual all-around titles in 1956 and 1960.",
    "idioma_origem": "en",
    "verificacao": "sustentada",
-   "nota_surpresa": 3
+   "nota_surpresa": 3,
+   "valor": 18,
+   "unidade": "medalhas"
   },
   {
    "id": "c-en-af449ca97b",
@@ -93,7 +95,9 @@
    "trecho_fonte": "is a woodblock print by the Japanese ukiyo-e artist Hokusai (1760–1849), created in late 1831 during the Edo period of Japanese history. […] Only about 100 prints, in varying conditions, are thought to have survived into the 21st century. […] The Great Wave off Kanagawa has been described as \"possibly the most reproduced image in the history of all art\" […] This woodblock print has influenced several Western artists and musicians, including Claude Debussy, Vincent van Gogh and Claude Monet.",
    "idioma_origem": "en",
    "verificacao": "sustentada",
-   "nota_surpresa": 3
+   "nota_surpresa": 3,
+   "valor": 100,
+   "unidade": "cópias"
   },
   {
    "id": "c-en-f5df751c24",
@@ -813,7 +817,9 @@
    "trecho_fonte": "Only approximately 10% of people with Tourette's exhibit coprolalia at all, and most Tourette's tics (which can be physical or verbal) often go unnoticed by casual observers.",
    "idioma_origem": "en",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 10,
+   "unidade": "%"
   },
   {
    "id": "c-eq-5652f16cfe",
@@ -1872,6 +1878,24 @@
    "nota_surpresa": 4
   },
   {
+   "id": "c-pt-04c9cf55ef",
+   "fato_id": "pt-04c9cf55ef",
+   "pergunta": "Quantas estrofes tem “Os Lusíadas”, de Camões?",
+   "resposta": "1.102 estrofes",
+   "explicacao": "São dez cantos e 8.816 versos.",
+   "tipo": "numero",
+   "categoria": "arte_e_cultura",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+   "trecho_fonte": "A obra é composta por dez cantos, 1 102 estrofes, conhecidas também como estâncias e 8 816 versos em oitavas decassilábicas, sujeitas ao esquema rimático fixo ABABABCC – oitava rima real, ou camoniana.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 1102,
+   "unidade": "estrofes"
+  },
+  {
    "id": "c-pt-05f8eeb7bf",
    "fato_id": "pt-05f8eeb7bf",
    "pergunta": "Em 1984, quanto a Gillette ofereceu a cada integrante da banda ZZ Top para raspar a barba numa campanha publicitária?",
@@ -2096,6 +2120,24 @@
    "nota_surpresa": 4
   },
   {
+   "id": "c-pt-0f60b7431c",
+   "fato_id": "pt-0f60b7431c",
+   "pergunta": "Quantos anos durou a Guerra dos Cem Anos?",
+   "resposta": "116 anos",
+   "explicacao": "Houve várias tréguas no meio. Cinco gerações de reis de duas dinastias rivais disputaram o trono.",
+   "tipo": "numero",
+   "categoria": "historia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Hundred_Years%27_War",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Guerra_dos_Cem_Anos",
+   "trecho_fonte": "Durante 116 anos, interrompidos por várias tréguas, cinco gerações de reis de duas dinastias rivais lutaram pelo trono do maior reino da Europa Ocidental.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 116,
+   "unidade": "anos"
+  },
+  {
    "id": "c-pt-1297f78d0a",
    "fato_id": "pt-1297f78d0a",
    "pergunta": "Em 1º de setembro de 1974, um SR-71 Blackbird voou de Nova York a Londres. Quanto tempo durou o voo?",
@@ -2109,7 +2151,9 @@
    "trecho_fonte": "O SR-71 também detém o recorde de \"velocidade em um curso reconhecido\" para voar de Nova York a Londres - distância de 3 461,53 milhas (5 570,79 km), 1 806,964 milhas por hora (2 908,027 km/h) e um tempo decorrido de 1 hora 54 minutos e 56,4 segundos - definido em 1º de setembro de 1974, enquanto voava pelo piloto da USAF James V. […] Widdifield, oficial de sistemas de reconhecimento (RSO). […] Isso equivale a uma velocidade média de cerca de Mach 2,72, incluindo desaceleração para reabastecimento em voo.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 115,
+   "unidade": "minutos"
   },
   {
    "id": "c-pt-13dce4cbe1",
@@ -2125,7 +2169,9 @@
    "trecho_fonte": "Os indicados não são revelados publicamente e nem são informados de que foram considerados para o prêmio. […] As nomeações e o conteúdo das deliberações são mantidos em segredo durante 50 anos.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 50,
+   "unidade": "anos"
   },
   {
    "id": "c-pt-14d19be788",
@@ -2381,7 +2427,9 @@
    "trecho_fonte": "Surgiu então a primeira lista telefônica do mundo, publicada em 21 de fevereiro de 1878 pela Connecticut District Telephone Company em New Haven, estado de Connecticut, nos Estados Unidos. […] Ela possuía apenas 50 nomes de empresas, escritórios e demais assinantes que tinham um telefone. […] Esta lista não continha o número do telefone, mas somente a relação de assinantes. […] Foi em 1880 em Massachusetts que passou-se a identificar os assinantes pelos números de telefone.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 3
+   "nota_surpresa": 3,
+   "valor": 50,
+   "unidade": "nomes"
   },
   {
    "id": "c-pt-2c755fda41",
@@ -2416,6 +2464,24 @@
    "nota_surpresa": 3
   },
   {
+   "id": "c-pt-2df1660fbd",
+   "fato_id": "pt-2df1660fbd",
+   "pergunta": "Quantos quilos de amostras da Lua as missões Apollo trouxeram, somadas?",
+   "resposta": "Cerca de 382 kg",
+   "explicacao": "Foram seis excursões à superfície. A maioria das rochas veio nas missões Apollo 15, 16 e 17.",
+   "tipo": "numero",
+   "categoria": "espaco",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Moon_rock",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Rocha_lunar",
+   "trecho_fonte": "Durante as seis excursões da Apollo a superfície lunar, foram colhidas 2415 amostras, pesando no total 382 kg (842 libras), sendo que a maioria dessas rochas foi coletada durante as missões Apollo 15, 16 e 17.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 382,
+   "unidade": "kg"
+  },
+  {
    "id": "c-pt-2e5564dd0f",
    "fato_id": "pt-2e5564dd0f",
    "pergunta": "No dia em que os alemães ocuparam Roma, que ordem o papa Pio XII deu à Guarda Suíça?",
@@ -2430,6 +2496,24 @@
    "idioma_origem": "pt",
    "verificacao": "sustentada",
    "nota_surpresa": 3
+  },
+  {
+   "id": "c-pt-2e9570e58d",
+   "fato_id": "pt-2e9570e58d",
+   "pergunta": "Quantos metros de altura tem a Torre Eiffel?",
+   "resposta": "330 metros",
+   "explicacao": "É a estrutura mais alta de Paris.",
+   "tipo": "numero",
+   "categoria": "geografia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Torre_Eiffel",
+   "trecho_fonte": "A torre tem 330 metros de altura, aproximadamente a mesma altura de um edifício de 110 andares, e é a estrutura mais alta de Paris.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 330,
+   "unidade": "metros"
   },
   {
    "id": "c-pt-2e96e2d16e",
@@ -2462,6 +2546,24 @@
    "idioma_origem": "pt",
    "verificacao": "sustentada",
    "nota_surpresa": 3
+  },
+  {
+   "id": "c-pt-305b2fc356",
+   "fato_id": "pt-305b2fc356",
+   "pergunta": "Quantos minutos a Estação Espacial Internacional leva para dar uma volta na Terra?",
+   "resposta": "Cerca de 92 minutos",
+   "explicacao": "A estação perde, em média, 100 metros de altitude por dia.",
+   "tipo": "numero",
+   "categoria": "espaco",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/International_Space_Station",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Espacial_Internacional",
+   "trecho_fonte": "A estação perde, em média, 100 metros de altitude por dia e orbita a Terra num período de cerca de 92 minutos.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 92,
+   "unidade": "minutos"
   },
   {
    "id": "c-pt-3274e3392c",
@@ -2861,7 +2963,9 @@
    "trecho_fonte": "Mehran Karimi Nasseri (Masjed Soleyman, 1945 – Aeroporto Charles de Gaulle, 12 de novembro de 2022) foi um iraniano que viveu no Terminal 1 do Aeroporto Charles de Gaulle, perto de Paris, de 1988 a 2006, por seus documentos terem sido roubados. […] Mehran inclusive recebeu 300 mil dólares da DreamWorks, produtora de Spielberg, pelos direitos de sua história",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 18,
+   "unidade": "anos"
   },
   {
    "id": "c-pt-5176aa7c20",
@@ -2909,7 +3013,9 @@
    "trecho_fonte": "A maioria das espécies de Drosophila são moscas pequenas, com cerca de 2–4 mm de comprimento. […] Os machos desse gênero são conhecidos por terem os espermatozoides mais longos de todos os organismos estudados na Terra, em particular uma espécie, Drosophila bifurca, cujos espermatozoides possuem 58 mm de comprimento. […] Os espermatozoides de D. melanogaster têm 1,8 mm de comprimento, embora ainda seja cerca de 35 vezes mais longo do que o esperma humano.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 58,
+   "unidade": "mm"
   },
   {
    "id": "c-pt-52c187cc8a",
@@ -2992,6 +3098,42 @@
    "nota_surpresa": 3
   },
   {
+   "id": "c-pt-57d544b6f8",
+   "fato_id": "pt-57d544b6f8",
+   "pergunta": "Quantos anos de reinado a rainha Elizabeth II celebrou em fevereiro de 2022?",
+   "resposta": "70 anos",
+   "explicacao": "Ela é a única monarca britânica a ter celebrado um Jubileu de Platina.",
+   "tipo": "numero",
+   "categoria": "historia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Elizabeth_II",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Isabel_II_do_Reino_Unido",
+   "trecho_fonte": "Em 6 de fevereiro de 2022, Isabel II celebrou 70 anos de reinado, sendo a única monarca britânica a celebrar um Jubileu de Platina.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 70,
+   "unidade": "anos"
+  },
+  {
+   "id": "c-pt-585cf87175",
+   "fato_id": "pt-585cf87175",
+   "pergunta": "Quantos metros de altura tem o arranha-céu Burj Khalifa, em Dubai?",
+   "resposta": "828 metros",
+   "explicacao": "Ele chegou à altura final em 17 de janeiro de 2009.",
+   "tipo": "numero",
+   "categoria": "ciencia_e_tecnologia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Burj_Khalifa",
+   "trecho_fonte": "No dia 17 de janeiro de 2009 o Burj Dubai alcançou sua altura final de 828 metros acima do nível do solo e 844 metros acima do nível do mar (é a soma dos seus 828 metros mais 16 metros de altitude da própria cidade).",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 828,
+   "unidade": "metros"
+  },
+  {
    "id": "c-pt-5dd0ff9f83",
    "fato_id": "pt-5dd0ff9f83",
    "pergunta": "Em 2002, a palavra “selfie” passou a ser usada com o sentido atual num fórum on-line de qual país?",
@@ -3053,7 +3195,9 @@
    "trecho_fonte": "A viagem começou com uma tripulação de cerca de 265 homens a bordo de cinco navios, mas apenas 18 homens retornaram vivos na Victoria […] A Victoria conseguiu retornar à Espanha com um carregamento de especiarias, cujo valor cobriu o custo de toda a frota original. […] A partir daí, a Victoria foi a única nau a completar a viagem de volta, cruzando águas desconhecidas do Oceano Índico sob o comando de Juan Sebastián Elcano.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 18,
+   "unidade": "homens"
   },
   {
    "id": "c-pt-6b3a7ecf49",
@@ -3085,7 +3229,9 @@
    "trecho_fonte": "Ele afundou durante sua viagem inaugural em 10 de agosto de 1628 depois de viajar apenas 1,3 quilômetro. […] O Vasa foi um dos primeiros exemplos de navio de guerra com dois conveses de canhões completos […] A distribuição geral de peso, especialmente no casco, era muito concentrada em cima.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 5
+   "nota_surpresa": 5,
+   "valor": 1300,
+   "unidade": "metros"
   },
   {
    "id": "c-pt-6e3af6a8bc",
@@ -3277,7 +3423,9 @@
    "trecho_fonte": "A Copa João Havelange foi a edição do ano 2000 do Campeonato Brasileiro de Futebol […] Assim, teve-se o Campeonato Brasileiro com a maior quantidade de equipes participantes, 116, divididos em quatro módulos na primeira fase. […] O campeão foi o Vasco da Gama, que conseguiu o seu quarto título nacional, repetindo os feitos de 1974, 1989 e 1997. […] O vice-campeão foi o São Caetano",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 116,
+   "unidade": "clubes"
   },
   {
    "id": "c-pt-800ddc06bf",
@@ -3389,7 +3537,9 @@
    "trecho_fonte": "José Alberto \"Pepe\" Mujica Cordano (Montevidéu, 20 de maio de 1935 – Montevidéu, 13 de maio de 2025) foi um político e agricultor uruguaio que serviu como o 40.º presidente do Uruguai entre 2010 e 2015. […] Seu estilo de liderança foi marcado pela austeridade, simplicidade e coerência entre discurso e prática pessoais, sendo conhecido por doar cerca de 90% de seu salário para instituições de caridade e viver em uma modesta chácara, dirigindo um Fusca 1987.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 90,
+   "unidade": "%"
   },
   {
    "id": "c-pt-8c72da1e93",
@@ -3405,7 +3555,9 @@
    "trecho_fonte": "Com um corpo robusto, longo, multi-segmentado, este verme é um dos maiores polychaetes do mundo, crescendo a até cerca de três metros de comprimento, embora a média observada esteja em torno de um metro. […] Este organismo enterra seu longo corpo no leito oceânico composto por cascalho, lama ou corais, onde fica a esperar pacientemente que algum estímulo externo atinja um de seus cinco tentáculos. […] Quando isso ocorre, utiliza suas acentuadas garras como arma de ataque, projetando-se com bastante velocidade contra a presa, a qual por vezes é cortada pela metade.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 3,
+   "unidade": "metros"
   },
   {
    "id": "c-pt-8ed7ac9c86",
@@ -3485,7 +3637,9 @@
    "trecho_fonte": "Burchardi de Halberstadt, na Alemanha, começou em 2001 com uma pausa de vários meses e deve prosseguir durante 639 anos, ou seja, terminará segundo o estipulado em 2640. […] Burchardi em Halberstadt tinha um órgão datado de 1361, 639 anos antes do início da execução em 2001.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 5
+   "nota_surpresa": 5,
+   "valor": 639,
+   "unidade": "anos"
   },
   {
    "id": "c-pt-95ecc3c1e1",
@@ -3664,6 +3818,24 @@
    "nota_surpresa": 4
   },
   {
+   "id": "c-pt-a0b9f047c8",
+   "fato_id": "pt-a0b9f047c8",
+   "pergunta": "Quantos anos levou a construção do Coliseu de Roma?",
+   "resposta": "Cerca de 8 anos",
+   "explicacao": "Começou em 72 d.C., com o imperador Vespasiano, e terminou em 80 d.C., com o filho dele, Tito.",
+   "tipo": "numero",
+   "categoria": "historia",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Colosseum",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Coliseu",
+   "trecho_fonte": "A construção começou sob o governo do imperador Vespasiano em 72 d.C. e foi concluída em 80 d.C., sob o regime do seu sucessor e herdeiro, Tito.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 8,
+   "unidade": "anos"
+  },
+  {
    "id": "c-pt-a2507495be",
    "fato_id": "pt-a2507495be",
    "pergunta": "Quanto tempo o planeta anão Éris leva para dar uma volta completa em torno do Sol?",
@@ -3677,7 +3849,9 @@
    "trecho_fonte": "Éris tem um período orbital de cerca de 560 anos e encontra-se a cerca de 97 UA do Sol, em seu afélio. […] Como Éris parecia ser maior que Plutão, a NASA inicialmente o descreveu como o \"décimo planeta\" do Sistema Solar. […] Isso, junto com a perspectiva de outros objetos de tamanho semelhante serem descobertos no futuro, motivou a União Astronômica Internacional (UAI) a definir o termo \"planeta\" pela primeira vez.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 3
+   "nota_surpresa": 3,
+   "valor": 560,
+   "unidade": "anos"
   },
   {
    "id": "c-pt-a2df096115",
@@ -3808,6 +3982,24 @@
    "nota_surpresa": 3
   },
   {
+   "id": "c-pt-ab34d4e62f",
+   "fato_id": "pt-ab34d4e62f",
+   "pergunta": "Um adulto tem 206 ossos. E um bebê, tem cerca de quantos?",
+   "resposta": "Cerca de 270 ossos",
+   "explicacao": "Alguns ossos se fundem durante o crescimento, e o total cai para 206 na idade adulta.",
+   "tipo": "numero",
+   "categoria": "corpo_e_saude",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Human_skeleton",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Esqueleto_humano",
+   "trecho_fonte": "O esqueleto de um bebê tem cerca de 270 ossos, os quais diminuem para 206 quando o indivíduo atinge a idade adulta, uma vez que alguns ossos se fundem.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 270,
+   "unidade": "ossos"
+  },
+  {
    "id": "c-pt-ac946878f1",
    "fato_id": "pt-ac946878f1",
    "pergunta": "Além do português, Dom Pedro II falava e escrevia em quantas línguas, entre elas sânscrito e tupi?",
@@ -3860,7 +4052,7 @@
    "fato_id": "pt-ad9fe0dddf",
    "pergunta": "Quantas combinações diferentes um cubo de Rubik pode ter?",
    "resposta": "Cerca de 43 quintilhões",
-   "explicacao": "O número exato é 43.252.003.274.489.860.000. A um movimento por segundo, sem repetir nenhuma, seriam mais de 1 trilhão de anos.",
+   "explicacao": "O número exato é 43.252.003.274.489.856.000. A um movimento por segundo, sem repetir nenhuma, seriam mais de 1 trilhão de anos.",
    "tipo": "numero",
    "categoria": "ciencia_e_tecnologia",
    "dificuldade": 3,
@@ -3952,6 +4144,42 @@
    "nota_surpresa": 3
   },
   {
+   "id": "c-pt-b27c259bdc",
+   "fato_id": "pt-b27c259bdc",
+   "pergunta": "Estima-se que a Grande Pirâmide de Gizé tenha quantos blocos?",
+   "resposta": "2,3 milhões de blocos",
+   "explicacao": "Para terminar em 20 anos, seria preciso mover em média mais de 12 blocos por hora, dia e noite.",
+   "tipo": "numero",
+   "categoria": "historia",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Grande_Pir%C3%A2mide_de_Giz%C3%A9",
+   "trecho_fonte": "Além disso, uma vez que consiste em uma estimativa de 2,3 milhões de blocos, concluir o edifício em 20 anos envolveria mover uma média de mais de 12 dos blocos por hora, dia e noite.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 2300000,
+   "unidade": "blocos"
+  },
+  {
+   "id": "c-pt-b2e5867e9b",
+   "fato_id": "pt-b2e5867e9b",
+   "pergunta": "Quantos anos terrestres Netuno leva para dar uma volta no Sol?",
+   "resposta": "Cerca de 165 anos",
+   "explicacao": "São 164,79 anos, a uma velocidade de cerca de 5,45 quilômetros por segundo.",
+   "tipo": "numero",
+   "categoria": "espaco",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Neptune",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Netuno_%28planeta%29",
+   "trecho_fonte": "Netuno completa uma translação ao redor do Sol a cada 164,79 anos terrestres, orbitando a uma velocidade de aproximadamente 5,45 quilômetros por segundo.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 165,
+   "unidade": "anos"
+  },
+  {
    "id": "c-pt-b2eec8125c",
    "fato_id": "pt-b2eec8125c",
    "pergunta": "O ioiô, na forma atual, nasceu em que país?",
@@ -3982,6 +4210,42 @@
    "idioma_origem": "pt",
    "verificacao": "sustentada",
    "nota_surpresa": 3
+  },
+  {
+   "id": "c-pt-b468453e99",
+   "fato_id": "pt-b468453e99",
+   "pergunta": "Quantos anos Michelangelo levou para pintar o teto da Capela Sistina?",
+   "resposta": "Cerca de 4 anos",
+   "explicacao": "Os afrescos foram pintados entre 1508 e 1512.",
+   "tipo": "numero",
+   "categoria": "arte_e_cultura",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Capela_Sistina",
+   "trecho_fonte": "Na abóbada estão os famosos afrescos de Michelangelo, pintados entre 1508 e 1512.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 4,
+   "unidade": "anos"
+  },
+  {
+   "id": "c-pt-b569a25fb0",
+   "fato_id": "pt-b569a25fb0",
+   "pergunta": "Quantos quilômetros tem a Ponte Rio-Niterói?",
+   "resposta": "13,29 km",
+   "explicacao": "São 8,8 quilômetros sobre a água. O vão central tem 300 metros de extensão e 72 de altura.",
+   "tipo": "numero",
+   "categoria": "geografia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Rio%E2%80%93Niter%C3%B3i_Bridge",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Ponte_Rio-Niter%C3%B3i",
+   "trecho_fonte": "A ponte tem 13,29 quilômetros de comprimento, sendo 8,8 quilômetros sobre a água e um vão central de 300 metros de extensão com 72 metros de altura para permitir a passagem de centenas de navios que entram e saem da Baía de Guanabara todos os meses.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 13.29,
+   "unidade": "km"
   },
   {
    "id": "c-pt-b578562481",
@@ -4112,6 +4376,24 @@
    "nota_surpresa": 5
   },
   {
+   "id": "c-pt-c0197295fe",
+   "fato_id": "pt-c0197295fe",
+   "pergunta": "Quantas unidades geradoras tem a usina de Itaipu?",
+   "resposta": "20 unidades",
+   "explicacao": "Cada uma tem 700 MW. Juntas, somam 14 mil MW de potência.",
+   "tipo": "numero",
+   "categoria": "ciencia_e_tecnologia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Itaipu_Dam",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Itaipu",
+   "trecho_fonte": "Possuindo 20 unidades geradoras de 700 MW cada e projeto hidráulico de 118 m, Itaipu tem uma potência de geração (capacidade) de 14 mil MW.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 20,
+   "unidade": "unidades"
+  },
+  {
    "id": "c-pt-c06c9477fb",
    "fato_id": "pt-c06c9477fb",
    "pergunta": "Em 1995, descobriu-se que a Nebulosa do Bumerangue estava a que temperatura?",
@@ -4237,7 +4519,9 @@
    "trecho_fonte": "Esther Mary Vergeer (Woerden, 18 de Julho de 1981) é uma ex-paratenista profissional holandesa. […] O recorde da holandesa é de 120 torneios conquistados de forma consecutiva […] Invencibilidade: 470 jogos de 6 de Fevereiro de 2003 - 8 de Setembro de 2012 (última vez que jogou)",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 470,
+   "unidade": "partidas"
   },
   {
    "id": "c-pt-c89b029998",
@@ -4368,6 +4652,42 @@
    "nota_surpresa": 4
   },
   {
+   "id": "c-pt-d4cc0b7d58",
+   "fato_id": "pt-d4cc0b7d58",
+   "pergunta": "Quantas horas Armstrong e Aldrin ficaram na Lua, contando o tempo dentro do módulo?",
+   "resposta": "Cerca de 21 horas e meia",
+   "explicacao": "Depois eles se reencontraram com Collins.",
+   "tipo": "numero",
+   "categoria": "espaco",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Apollo_11",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Apollo_11",
+   "trecho_fonte": "Armstrong e Aldrin passaram um total de 21 horas e meia na Lua até reencontrarem-se com Collins.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 21.5,
+   "unidade": "horas"
+  },
+  {
+   "id": "c-pt-d6a02b9d49",
+   "fato_id": "pt-d6a02b9d49",
+   "pergunta": "Quantas teclas têm praticamente todos os pianos modernos?",
+   "resposta": "88 teclas",
+   "explicacao": "São sete oitavas mais uma terça menor.",
+   "tipo": "numero",
+   "categoria": "arte_e_cultura",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Piano",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Piano",
+   "trecho_fonte": "Praticamente todos os pianos modernos têm 88 teclas (sete oitavas mais uma terça menor, desde o Lá-2 (ou A0 científico) (27,5 Hz) ao Dó 7 (ou C8 científico) (4 186 Hz)).",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 88,
+   "unidade": "teclas"
+  },
+  {
    "id": "c-pt-d7ae8f6e19",
    "fato_id": "pt-d7ae8f6e19",
    "pergunta": "Desde 1999, Portugal tem uma segunda língua oficial além do português. Qual?",
@@ -4478,6 +4798,24 @@
    "idioma_origem": "pt",
    "verificacao": "sustentada",
    "nota_surpresa": 5
+  },
+  {
+   "id": "c-pt-dd9995c392",
+   "fato_id": "pt-dd9995c392",
+   "pergunta": "Quantas horas Júpiter leva para dar uma volta em torno de si mesmo?",
+   "resposta": "Quase 10 horas",
+   "explicacao": "É a rotação mais rápida entre os planetas do Sistema Solar, e ela deixa Júpiter achatado nos polos.",
+   "tipo": "numero",
+   "categoria": "espaco",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Jupiter",
+   "artigo_url": "https://pt.wikipedia.org/wiki/J%C3%BApiter_%28planeta%29",
+   "trecho_fonte": "A rotação de Júpiter é a mais rápida entre todos os planetas do Sistema Solar – o planeta completa uma volta em torno de si mesmo em menos de 10 horas, criando um achatamento polar facilmente visível em um telescópio amador na Terra.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 10,
+   "unidade": "horas"
   },
   {
    "id": "c-pt-dfe9ee9e7a",
@@ -4605,7 +4943,9 @@
    "trecho_fonte": "Algumas doenças podem ser transmitidas pelo espirro que espalha até 40 000 gotículas infecciosas cujo diâmetro varia de 0,5 a 5 µm.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 3
+   "nota_surpresa": 3,
+   "valor": 40000,
+   "unidade": "gotículas"
   },
   {
    "id": "c-pt-e5fdcc9cab",
@@ -4701,7 +5041,27 @@
    "trecho_fonte": "O proteu (também grafado próteo)  (Proteus anguinus) é um anfíbio cego endémico às águas subterrâneas das cavernas dos carstes dináricos do sul da Europa. […] Quando a comida é pouca, reduz a sua actividade e o seu metabolismo, e pode também reabsorver os seus próprios tecidos em casos graves. […] Experiências controladas mostraram que um proteu pode sobreviver até dez anos sem comida.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 10,
+   "unidade": "anos"
+  },
+  {
+   "id": "c-pt-ee190fc8f9",
+   "fato_id": "pt-ee190fc8f9",
+   "pergunta": "Quantos quilômetros a Muralha da China mede na totalidade, segundo o anúncio de 2012?",
+   "resposta": "21.196 km",
+   "explicacao": "A altura é de aproximadamente 7 metros.",
+   "tipo": "numero",
+   "categoria": "geografia",
+   "dificuldade": 3,
+   "fonte_url": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Muralha_da_China",
+   "trecho_fonte": "Em 2012 foi anunciado que a Muralha da China mede 21196 quilômetros na totalidade e aproximadamente 7 metros de altura.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 4,
+   "valor": 21196,
+   "unidade": "km"
   },
   {
    "id": "c-pt-ef4a737842",
@@ -4848,6 +5208,24 @@
    "nota_surpresa": 3
   },
   {
+   "id": "c-pt-fbe30f0fb8",
+   "fato_id": "pt-fbe30f0fb8",
+   "pergunta": "Quantos metros de profundidade tem a Fossa das Marianas, o local mais profundo dos oceanos?",
+   "resposta": "Cerca de 11 mil metros",
+   "explicacao": "A medida é de 10.984 metros.",
+   "tipo": "numero",
+   "categoria": "geografia",
+   "dificuldade": 2,
+   "fonte_url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+   "artigo_url": "https://pt.wikipedia.org/wiki/Fossa_das_Marianas",
+   "trecho_fonte": "Fossa das Marianas é o local mais profundo dos oceanos, atingindo uma profundidade de 10 984 metros.",
+   "idioma_origem": "pt",
+   "verificacao": "sustentada",
+   "nota_surpresa": 3,
+   "valor": 10984,
+   "unidade": "metros"
+  },
+  {
    "id": "c-pt-fbf8f5535c",
    "fato_id": "pt-fbf8f5535c",
    "pergunta": "Quanto tempo durou a partida de tênis entre Nicolas Mahut e John Isner na primeira rodada de Wimbledon, em 2010?",
@@ -4861,7 +5239,9 @@
    "trecho_fonte": "A partida durou 11 horas e 5 minutos, e os tenistas disputaram 980 pontos em 183 games. […] A partida começou a ser disputada no dia 22 de junho de 2010, mas teve que ser interrompida por duas vezes devido à falta de iluminação natural, terminando assim somente no dia 24 de junho de 2010. […] Uma curiosidade é que após o 50/50, o placar em tempo real do site de Wimbledon entrou em pane. […] O marcador passou a exibir 1/0 Isner, em vez de 51/50.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 665,
+   "unidade": "minutos"
   },
   {
    "id": "c-pt-fdaaee103b",
@@ -4893,7 +5273,9 @@
    "trecho_fonte": "A neve era usada como isolante térmico, graças a presença de bolhas de ar. […] Na parte externa, a temperatura pode ser tão baixa quanto -45 °C, mas no interior a temperatura pode variar desde -7 °C a 16 °C quando aquecido apenas com o calor do corpo.",
    "idioma_origem": "pt",
    "verificacao": "sustentada",
-   "nota_surpresa": 4
+   "nota_surpresa": 4,
+   "valor": 16,
+   "unidade": "°C"
   },
   {
    "id": "c-pt-fe80211820",

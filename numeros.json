@@ -1,0 +1,1210 @@
+{
+ "total": 101,
+ "temas": {
+  "animais": 3,
+  "brasil": 4,
+  "ciencia": 5,
+  "corpo": 4,
+  "cultura": 10,
+  "espaco": 7,
+  "esporte": 9,
+  "geografia": 14,
+  "historia": 12,
+  "invencoes": 13,
+  "paises": 20
+ },
+ "cartas": [
+  {
+   "id": "n-7d4a573a65",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer no Japão em 2024",
+   "unidade": "anos",
+   "resposta": 84,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=JP"
+   ]
+  },
+  {
+   "id": "n-a267ab9fea",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na Nigéria em 2024",
+   "unidade": "anos",
+   "resposta": 55,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=NG"
+   ]
+  },
+  {
+   "id": "n-6435fdc79b",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer em Portugal em 2024",
+   "unidade": "anos",
+   "resposta": 82,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=PT"
+   ]
+  },
+  {
+   "id": "n-7ab0aaf31a",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer nos Estados Unidos em 2024",
+   "unidade": "anos",
+   "resposta": 79,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=US"
+   ]
+  },
+  {
+   "id": "n-6552ebde4a",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na Índia em 2024",
+   "unidade": "anos",
+   "resposta": 72,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=IN"
+   ]
+  },
+  {
+   "id": "n-dc83dba951",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer em Cuba em 2024",
+   "unidade": "anos",
+   "resposta": 78,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CU"
+   ]
+  },
+  {
+   "id": "n-e8827d8a27",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer em Angola em 2024",
+   "unidade": "anos",
+   "resposta": 65,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AO"
+   ]
+  },
+  {
+   "id": "n-5140cd59a6",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na Rússia em 2024",
+   "unidade": "anos",
+   "resposta": 73,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=RU"
+   ]
+  },
+  {
+   "id": "n-a435baf8f6",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na Argentina em 2024",
+   "unidade": "anos",
+   "resposta": 78,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AR"
+   ]
+  },
+  {
+   "id": "n-89e1801bf0",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na China em 2024",
+   "unidade": "anos",
+   "resposta": 78,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=CN"
+   ]
+  },
+  {
+   "id": "n-395375d5d0",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer no Haiti em 2024",
+   "unidade": "anos",
+   "resposta": 65,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=HT"
+   ]
+  },
+  {
+   "id": "n-933868d828",
+   "tema": "paises",
+   "pergunta": "Expectativa de vida ao nascer na Austrália em 2024",
+   "unidade": "anos",
+   "resposta": 83,
+   "curiosidade": "No Brasil, era de 76 anos no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/SP.DYN.LE00.IN?locations=AU"
+   ]
+  },
+  {
+   "id": "n-44fdb7fc66",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas no Suriname em 2024",
+   "unidade": "%",
+   "resposta": 92,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=SR"
+   ]
+  },
+  {
+   "id": "n-ba69e0d5aa",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas na Finlândia em 2024",
+   "unidade": "%",
+   "resposta": 74,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=FI"
+   ]
+  },
+  {
+   "id": "n-a0b25f931d",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas no Japão em 2024",
+   "unidade": "%",
+   "resposta": 68,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=JP"
+   ]
+  },
+  {
+   "id": "n-e6ec9b6f1a",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas no Gabão em 2024",
+   "unidade": "%",
+   "resposta": 91,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=GA"
+   ]
+  },
+  {
+   "id": "n-91990d304f",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas na Alemanha em 2024",
+   "unidade": "%",
+   "resposta": 33,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=DE"
+   ]
+  },
+  {
+   "id": "n-8f9b259d66",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas em Portugal em 2024",
+   "unidade": "%",
+   "resposta": 37,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=PT"
+   ]
+  },
+  {
+   "id": "n-f403daf3ba",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas na Austrália em 2024",
+   "unidade": "%",
+   "resposta": 17,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=AU"
+   ]
+  },
+  {
+   "id": "n-768a208bd0",
+   "tema": "paises",
+   "pergunta": "Parte do território coberta por florestas na Índia em 2024",
+   "unidade": "%",
+   "resposta": 24,
+   "curiosidade": "No Brasil, era de 59% no mesmo ano. Dado do Banco Mundial.",
+   "fontes": [
+    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS?locations=IN"
+   ]
+  },
+  {
+   "id": "n-78885225c5",
+   "tema": "geografia",
+   "pergunta": "Altura da maior onda já surfada",
+   "unidade": "m",
+   "resposta": 26,
+   "curiosidade": "O alemão Sebastian Steudtner surfou 26,21 m em Nazaré, Portugal, em 2020.",
+   "fontes": [
+    "https://en.wikipedia.org/wiki/Sebastian_Steudtner",
+    "https://en.wikipedia.org/wiki/Nazar%C3%A9%2C_Portugal"
+   ]
+  },
+  {
+   "id": "n-f3a1d6ae30",
+   "tema": "geografia",
+   "pergunta": "Altura da Torre Eiffel",
+   "unidade": "m",
+   "resposta": 330,
+   "curiosidade": "É a estrutura mais alta de Paris.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Torre_Eiffel",
+    "https://en.wikipedia.org/wiki/Eiffel_Tower"
+   ]
+  },
+  {
+   "id": "n-354d79a3fa",
+   "tema": "geografia",
+   "pergunta": "Comprimento total da Muralha da China",
+   "unidade": "km",
+   "resposta": 21196,
+   "curiosidade": "A medida foi anunciada em 2012. A muralha tem cerca de 7 m de altura.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Muralha_da_China",
+    "https://en.wikipedia.org/wiki/Great_Wall_of_China"
+   ]
+  },
+  {
+   "id": "n-78632e7302",
+   "tema": "geografia",
+   "pergunta": "Altura do Burj Khalifa, em Dubai",
+   "unidade": "m",
+   "resposta": 828,
+   "curiosidade": "Chegou à altura máxima em 17 de janeiro de 2009.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Burj_Khalifa",
+    "https://en.wikipedia.org/wiki/Burj_Khalifa"
+   ]
+  },
+  {
+   "id": "n-8107de0015",
+   "tema": "geografia",
+   "pergunta": "Altura da Estátua da Unidade, na Índia",
+   "unidade": "m",
+   "resposta": 182,
+   "curiosidade": "É a estátua mais alta do mundo.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Est%C3%A1tua_da_Unidade",
+    "https://en.wikipedia.org/wiki/Statue_of_Unity"
+   ]
+  },
+  {
+   "id": "n-0824ea3bb6",
+   "tema": "geografia",
+   "pergunta": "Altitude do Monte Everest",
+   "unidade": "m",
+   "resposta": 8849,
+   "curiosidade": "A medição de 2020, feita por Nepal e China, deu 8.848,86 m.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Monte_Everest",
+    "https://en.wikipedia.org/wiki/Mount_Everest"
+   ]
+  },
+  {
+   "id": "n-931b632faf",
+   "tema": "geografia",
+   "pergunta": "Altitude de Machu Picchu",
+   "unidade": "m",
+   "resposta": 2430,
+   "curiosidade": "É uma cidadela inca do século XV, no sul do Peru.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Machu_Picchu",
+    "https://en.wikipedia.org/wiki/Machu_Picchu"
+   ]
+  },
+  {
+   "id": "n-d2e11272ca",
+   "tema": "geografia",
+   "pergunta": "Altitude aproximada de La Paz, na Bolívia",
+   "unidade": "m",
+   "resposta": 3650,
+   "curiosidade": "É a capital mais alta do mundo.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/La_Paz",
+    "https://en.wikipedia.org/wiki/La_Paz"
+   ]
+  },
+  {
+   "id": "n-3b7c6041e2",
+   "tema": "geografia",
+   "pergunta": "Número de ilhas das Filipinas",
+   "unidade": "ilhas",
+   "resposta": 7641,
+   "curiosidade": "A contagem antiga era de 7.107 ilhas.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Filipinas",
+    "https://en.wikipedia.org/wiki/Philippines"
+   ]
+  },
+  {
+   "id": "n-e0d1be31c0",
+   "tema": "geografia",
+   "pergunta": "Extensão do Canal do Panamá",
+   "unidade": "km",
+   "resposta": 80,
+   "curiosidade": "Ele atravessa o istmo do Panamá e liga o mar do Caribe ao Pacífico.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Canal_do_Panam%C3%A1",
+    "https://en.wikipedia.org/wiki/Panama_Canal"
+   ]
+  },
+  {
+   "id": "n-c187a52da4",
+   "tema": "geografia",
+   "pergunta": "Extensão do Canal de Suez",
+   "unidade": "km",
+   "resposta": 193,
+   "curiosidade": "Tem 24 m de profundidade e permite navegar entre a Europa e a Ásia sem contornar a África.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Canal_de_Suez",
+    "https://en.wikipedia.org/wiki/Suez_Canal"
+   ]
+  },
+  {
+   "id": "n-38042018ca",
+   "tema": "geografia",
+   "pergunta": "Extensão do Eurotúnel, entre a França e a Inglaterra",
+   "unidade": "km",
+   "resposta": 50,
+   "curiosidade": "São 37,9 km sob o mar, o trecho submarino mais longo do mundo entre os túneis.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Eurot%C3%BAnel",
+    "https://en.wikipedia.org/wiki/Channel_Tunnel"
+   ]
+  },
+  {
+   "id": "n-5a611644bf",
+   "tema": "geografia",
+   "pergunta": "Altura atingida pela água no megatsunami da baía de Lituya, no Alasca",
+   "unidade": "m",
+   "resposta": 524,
+   "curiosidade": "Foi em 1958. Um deslizamento de terra deslocou a água, que arrancou árvores encosta acima.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Megatsun%C3%A2mi",
+    "https://en.wikipedia.org/wiki/1958_Lituya_Bay_earthquake_and_megatsunami"
+   ]
+  },
+  {
+   "id": "n-29f54cc3cb",
+   "tema": "geografia",
+   "pergunta": "Temperatura máxima dentro de um iglu aquecido só pelo calor do corpo",
+   "unidade": "°C",
+   "resposta": 16,
+   "curiosidade": "Do lado de fora, pode fazer −45 °C.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Iglu",
+    "https://en.wikipedia.org/wiki/Igloo"
+   ]
+  },
+  {
+   "id": "n-2953d8dbf5",
+   "tema": "brasil",
+   "pergunta": "Unidades geradoras da usina de Itaipu",
+   "unidade": "unidades",
+   "resposta": 20,
+   "curiosidade": "Cada uma tem 700 MW. As duas últimas entraram em operação entre 2006 e 2007.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Usina_Hidrel%C3%A9trica_de_Itaipu",
+    "https://en.wikipedia.org/wiki/Itaipu_Dam"
+   ]
+  },
+  {
+   "id": "n-580e43cc51",
+   "tema": "brasil",
+   "pergunta": "Comprimento da Ponte Rio-Niterói",
+   "unidade": "km",
+   "resposta": 13,
+   "curiosidade": "São 13,29 km, dos quais 8,8 km sobre a água. O vão central fica a 72 m de altura.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Ponte_Rio-Niter%C3%B3i",
+    "https://en.wikipedia.org/wiki/Rio%E2%80%93Niter%C3%B3i_Bridge"
+   ]
+  },
+  {
+   "id": "n-c7c87705f8",
+   "tema": "brasil",
+   "pergunta": "Estrelas na bandeira do Brasil",
+   "unidade": "estrelas",
+   "resposta": 27,
+   "curiosidade": "As quatro mais novas entraram em 1992: Amapá, Roraima, Rondônia e Tocantins.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Bandeira_do_Brasil",
+    "https://en.wikipedia.org/wiki/Flag_of_Brazil"
+   ]
+  },
+  {
+   "id": "n-ed1a2da55f",
+   "tema": "brasil",
+   "pergunta": "Clubes no Campeonato Brasileiro de 2000, a Copa João Havelange",
+   "unidade": "clubes",
+   "resposta": 116,
+   "curiosidade": "Foram divididos em quatro módulos. O Vasco foi campeão.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Copa_Jo%C3%A3o_Havelange",
+    "https://en.wikipedia.org/wiki/Copa_Jo%C3%A3o_Havelange"
+   ]
+  },
+  {
+   "id": "n-aaa5d257ad",
+   "tema": "esporte",
+   "pergunta": "Poles de Ayrton Senna na Fórmula 1",
+   "unidade": "poles",
+   "resposta": 65,
+   "curiosidade": "Foram 41 vitórias e 80 pódios em 161 corridas.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Ayrton_Senna",
+    "https://en.wikipedia.org/wiki/Ayrton_Senna"
+   ]
+  },
+  {
+   "id": "n-58047778bc",
+   "tema": "esporte",
+   "pergunta": "Vitórias de Ayrton Senna na Fórmula 1",
+   "unidade": "vitórias",
+   "resposta": 41,
+   "curiosidade": "Ele largou na pole 65 vezes.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Ayrton_Senna",
+    "https://en.wikipedia.org/wiki/Ayrton_Senna"
+   ]
+  },
+  {
+   "id": "n-f377e9518f",
+   "tema": "esporte",
+   "pergunta": "Gols de Marta em Copas do Mundo",
+   "unidade": "gols",
+   "resposta": 17,
+   "curiosidade": "Ela passou o alemão Miroslav Klose, que fez 16. Dos 17 gols, 16 foram com a perna esquerda.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Marta_%28futebolista%29",
+    "https://en.wikipedia.org/wiki/Marta_%28footballer%29"
+   ]
+  },
+  {
+   "id": "n-875ad841f9",
+   "tema": "esporte",
+   "pergunta": "Gols de Just Fontaine na Copa do Mundo de 1958",
+   "unidade": "gols",
+   "resposta": 13,
+   "curiosidade": "O francês fez todos em seis jogos, na Suécia.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Just_Fontaine",
+    "https://en.wikipedia.org/wiki/Just_Fontaine"
+   ]
+  },
+  {
+   "id": "n-76499445e8",
+   "tema": "esporte",
+   "pergunta": "Copas do Mundo disputadas por Formiga",
+   "unidade": "copas",
+   "resposta": 7,
+   "curiosidade": "Ela também jogou sete edições dos Jogos Olímpicos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Formiga_%28futebolista%29",
+    "https://en.wikipedia.org/wiki/Formiga_%28footballer%29"
+   ]
+  },
+  {
+   "id": "n-29e7702868",
+   "tema": "esporte",
+   "pergunta": "Duração da partida de tênis mais longa da história",
+   "unidade": "minutos",
+   "resposta": 665,
+   "curiosidade": "John Isner venceu Nicolas Mahut em 11 horas e 5 minutos, em Wimbledon, em 2010. O jogo levou três dias.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Mahut_x_Isner_em_Wimbledon_2010",
+    "https://en.wikipedia.org/wiki/Isner%E2%80%93Mahut_match_at_the_2010_Wimbledon_Championships"
+   ]
+  },
+  {
+   "id": "n-d626dc3dc1",
+   "tema": "esporte",
+   "pergunta": "Partidas seguidas vencidas pela tenista cadeirante Esther Vergeer",
+   "unidade": "partidas",
+   "resposta": 470,
+   "curiosidade": "A holandesa ficou invicta de 2003 até a última partida, em 2012.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Esther_Vergeer",
+    "https://en.wikipedia.org/wiki/Esther_Vergeer"
+   ]
+  },
+  {
+   "id": "n-c0f3f8788d",
+   "tema": "esporte",
+   "pergunta": "Medalhas olímpicas da ginasta soviética Larisa Latynina",
+   "unidade": "medalhas",
+   "resposta": 18,
+   "curiosidade": "Foram seis em cada uma das edições de 1956, 1960 e 1964.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Larissa_Latynina",
+    "https://en.wikipedia.org/wiki/Larisa_Latynina"
+   ]
+  },
+  {
+   "id": "n-e99ec8c557",
+   "tema": "esporte",
+   "pergunta": "Gols da Austrália contra a Samoa Americana em 2001",
+   "unidade": "gols",
+   "resposta": 31,
+   "curiosidade": "Terminou 31 a 0, pelas eliminatórias da Copa de 2002. Archie Thompson fez 13.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Austr%C3%A1lia_31%E2%80%930_Samoa_Americana_%282001%29",
+    "https://en.wikipedia.org/wiki/Australia_31%E2%80%930_American_Samoa"
+   ]
+  },
+  {
+   "id": "n-1362446bda",
+   "tema": "invencoes",
+   "pergunta": "Ano em que o basquete foi inventado",
+   "unidade": "ano",
+   "resposta": 1891,
+   "curiosidade": "O professor canadense James Naismith criou o jogo nos Estados Unidos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Basquetebol",
+    "https://en.wikipedia.org/wiki/Basketball"
+   ]
+  },
+  {
+   "id": "n-70636ea3af",
+   "tema": "invencoes",
+   "pergunta": "Ano em que o vôlei foi inventado",
+   "unidade": "ano",
+   "resposta": 1895,
+   "curiosidade": "William G. Morgan criou o esporte nos Estados Unidos, quatro anos depois do basquete.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Voleibol",
+    "https://en.wikipedia.org/wiki/Volleyball"
+   ]
+  },
+  {
+   "id": "n-a57b4ad36b",
+   "tema": "invencoes",
+   "pergunta": "Ano em que a dinamite foi inventada",
+   "unidade": "ano",
+   "resposta": 1866,
+   "curiosidade": "O sueco Alfred Nobel a patenteou no ano seguinte.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Dinamite",
+    "https://en.wikipedia.org/wiki/Dynamite"
+   ]
+  },
+  {
+   "id": "n-9da3a15038",
+   "tema": "invencoes",
+   "pergunta": "Ano em que o estetoscópio foi inventado",
+   "unidade": "ano",
+   "resposta": 1816,
+   "curiosidade": "Foi o médico francês René Laënnec, em Paris.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Estetosc%C3%B3pio",
+    "https://en.wikipedia.org/wiki/Stethoscope"
+   ]
+  },
+  {
+   "id": "n-a00edce30c",
+   "tema": "invencoes",
+   "pergunta": "Ano em que os raios X foram descobertos",
+   "unidade": "ano",
+   "resposta": 1895,
+   "curiosidade": "O alemão Wilhelm Röntgen fez a descoberta em 8 de novembro.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Raios_X",
+    "https://en.wikipedia.org/wiki/X-ray"
+   ]
+  },
+  {
+   "id": "n-546e57e190",
+   "tema": "invencoes",
+   "pergunta": "Ano em que a penicilina foi descoberta",
+   "unidade": "ano",
+   "resposta": 1928,
+   "curiosidade": "Alexander Fleming, médico escocês, saiu de férias e esqueceu uma cultura de bactérias.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Penicilina",
+    "https://en.wikipedia.org/wiki/Penicillin"
+   ]
+  },
+  {
+   "id": "n-6e03de26ca",
+   "tema": "invencoes",
+   "pergunta": "Ano em que o cubo mágico foi inventado",
+   "unidade": "ano",
+   "resposta": 1974,
+   "curiosidade": "O criador é Ernő Rubik, professor húngaro de arquitetura.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Cubo_de_Rubik",
+    "https://en.wikipedia.org/wiki/Rubik%27s_Cube"
+   ]
+  },
+  {
+   "id": "n-df9a71e08b",
+   "tema": "invencoes",
+   "pergunta": "Ano em que Alexander Graham Bell patenteou o telefone",
+   "unidade": "ano",
+   "resposta": 1876,
+   "curiosidade": "A patente saiu em março, nos Estados Unidos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Telefone",
+    "https://en.wikipedia.org/wiki/Telephone"
+   ]
+  },
+  {
+   "id": "n-b0c0a05735",
+   "tema": "invencoes",
+   "pergunta": "Ano em que a World Wide Web foi proposta",
+   "unidade": "ano",
+   "resposta": 1989,
+   "curiosidade": "Tim Berners-Lee apresentou a ideia ao CERN em março. A web foi aberta ao público em 1993.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/World_Wide_Web",
+    "https://en.wikipedia.org/wiki/World_Wide_Web"
+   ]
+  },
+  {
+   "id": "n-9dc448590c",
+   "tema": "invencoes",
+   "pergunta": "Ano em que a Coca-Cola começou a ser vendida",
+   "unidade": "ano",
+   "resposta": 1886,
+   "curiosidade": "Foi numa farmácia de Atlanta, a cinco centavos de dólar o copo.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Coca-Cola",
+    "https://en.wikipedia.org/wiki/Coca-Cola"
+   ]
+  },
+  {
+   "id": "n-b013154638",
+   "tema": "invencoes",
+   "pergunta": "Ano de lançamento da boneca Barbie",
+   "unidade": "ano",
+   "resposta": 1959,
+   "curiosidade": "A estreia foi em 9 de março, numa feira de brinquedos em Nova York.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Barbie",
+    "https://en.wikipedia.org/wiki/Barbie"
+   ]
+  },
+  {
+   "id": "n-2e07159eeb",
+   "tema": "invencoes",
+   "pergunta": "Ano de lançamento do jogo Pac-Man",
+   "unidade": "ano",
+   "resposta": 1980,
+   "curiosidade": "Saiu no Japão em 22 de maio, com o nome Puck Man.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Pac-Man",
+    "https://en.wikipedia.org/wiki/Pac-Man"
+   ]
+  },
+  {
+   "id": "n-815cebb184",
+   "tema": "invencoes",
+   "pergunta": "Ano em que um código de barras de produto foi lido num caixa pela primeira vez",
+   "unidade": "ano",
+   "resposta": 1974,
+   "curiosidade": "O produto era um pacote de dez chicletes, em 26 de junho.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/C%C3%B3digo_de_barras",
+    "https://en.wikipedia.org/wiki/Barcode"
+   ]
+  },
+  {
+   "id": "n-fa1e171b4c",
+   "tema": "cultura",
+   "pergunta": "Ano de publicação da primeira parte de Dom Quixote",
+   "unidade": "ano",
+   "resposta": 1605,
+   "curiosidade": "A segunda parte saiu dez anos depois, em 1615.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Dom_Quixote",
+    "https://en.wikipedia.org/wiki/Don_Quixote"
+   ]
+  },
+  {
+   "id": "n-2a91f7f227",
+   "tema": "historia",
+   "pergunta": "Duração da Guerra dos Cem Anos",
+   "unidade": "anos",
+   "resposta": 116,
+   "curiosidade": "Foi de 1337 a 1453, com várias tréguas no meio.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Guerra_dos_Cem_Anos",
+    "https://en.wikipedia.org/wiki/Hundred_Years%27_War"
+   ]
+  },
+  {
+   "id": "n-5e61202ece",
+   "tema": "historia",
+   "pergunta": "Tempo que o Muro de Berlim ficou de pé",
+   "unidade": "anos",
+   "resposta": 28,
+   "curiosidade": "Começou a ser derrubado na noite de 9 de novembro de 1989.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Muro_de_Berlim",
+    "https://en.wikipedia.org/wiki/Berlin_Wall"
+   ]
+  },
+  {
+   "id": "n-215b193302",
+   "tema": "historia",
+   "pergunta": "Tempo que Nelson Mandela passou na prisão",
+   "unidade": "anos",
+   "resposta": 27,
+   "curiosidade": "A primeira prisão foi em Robben Island.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Nelson_Mandela",
+    "https://en.wikipedia.org/wiki/Nelson_Mandela"
+   ]
+  },
+  {
+   "id": "n-4a7e9428d8",
+   "tema": "historia",
+   "pergunta": "Duração do reinado de Luís XIV, da França",
+   "unidade": "anos",
+   "resposta": 72,
+   "curiosidade": "É o reinado mais longo da história.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Lu%C3%ADs_XIV_de_Fran%C3%A7a",
+    "https://en.wikipedia.org/wiki/Louis_XIV"
+   ]
+  },
+  {
+   "id": "n-7f294efcef",
+   "tema": "historia",
+   "pergunta": "Idade de Cleópatra quando morreu",
+   "unidade": "anos",
+   "resposta": 39,
+   "curiosidade": "Ela morreu em agosto de 30 a.C.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Cle%C3%B3patra",
+    "https://en.wikipedia.org/wiki/Cleopatra"
+   ]
+  },
+  {
+   "id": "n-876be67a12",
+   "tema": "historia",
+   "pergunta": "Objetos encontrados na tumba de Tutancâmon",
+   "unidade": "objetos",
+   "resposta": 5398,
+   "curiosidade": "Entre eles estavam um caixão de ouro maciço e a máscara mortuária.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Tutanc%C3%A2mon",
+    "https://en.wikipedia.org/wiki/Tomb_of_Tutankhamun"
+   ]
+  },
+  {
+   "id": "n-4d780d07a1",
+   "tema": "historia",
+   "pergunta": "Homens que voltaram na nau Victoria, a única da expedição de Magalhães a dar a volta ao mundo",
+   "unidade": "homens",
+   "resposta": 18,
+   "curiosidade": "Eram cerca de 265 na partida, em cinco navios.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Victoria_%28nau%29",
+    "https://en.wikipedia.org/wiki/Magellan_expedition"
+   ]
+  },
+  {
+   "id": "n-ba6f95c230",
+   "tema": "historia",
+   "pergunta": "Distância que o navio sueco Vasa navegou antes de afundar na viagem inaugural",
+   "unidade": "m",
+   "resposta": 1300,
+   "curiosidade": "Foi em 10 de agosto de 1628.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Vasa_%28navio%29",
+    "https://en.wikipedia.org/wiki/Vasa_%28ship%29"
+   ]
+  },
+  {
+   "id": "n-3ae44198c7",
+   "tema": "historia",
+   "pergunta": "Tempo que um iraniano morou no aeroporto Charles de Gaulle, em Paris",
+   "unidade": "anos",
+   "resposta": 18,
+   "curiosidade": "Mehran Karimi Nasseri viveu no Terminal 1 de 1988 a 2006.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Mehran_Karimi_Nasseri",
+    "https://en.wikipedia.org/wiki/Mehran_Karimi_Nasseri"
+   ]
+  },
+  {
+   "id": "n-6788aceacc",
+   "tema": "historia",
+   "pergunta": "Nomes na primeira lista telefônica do mundo",
+   "unidade": "nomes",
+   "resposta": 50,
+   "curiosidade": "Saiu em 1878, em New Haven, nos Estados Unidos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Lista_telef%C3%B4nica",
+    "https://en.wikipedia.org/wiki/Telephone_directory"
+   ]
+  },
+  {
+   "id": "n-3331d9405a",
+   "tema": "historia",
+   "pergunta": "Comprimento do Titanic",
+   "unidade": "m",
+   "resposta": 269,
+   "curiosidade": "Ele tinha 28 m de largura e 53 m de altura.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Titanic",
+    "https://en.wikipedia.org/wiki/Titanic"
+   ]
+  },
+  {
+   "id": "n-b0873aa391",
+   "tema": "historia",
+   "pergunta": "Mineiros presos na mina San José, no Chile, em 2010",
+   "unidade": "mineiros",
+   "resposta": 33,
+   "curiosidade": "Todos foram resgatados, 69 dias depois.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Acidente_na_mina_San_Jos%C3%A9_em_2010",
+    "https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident"
+   ]
+  },
+  {
+   "id": "n-e3c3b3fb1d",
+   "tema": "cultura",
+   "pergunta": "Teclas de um piano comum",
+   "unidade": "teclas",
+   "resposta": 88,
+   "curiosidade": "São sete oitavas mais uma terça menor.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Piano",
+    "https://en.wikipedia.org/wiki/Piano"
+   ]
+  },
+  {
+   "id": "n-e70d17e509",
+   "tema": "cultura",
+   "pergunta": "Estrofes de Os Lusíadas, de Camões",
+   "unidade": "estrofes",
+   "resposta": 1102,
+   "curiosidade": "São dez cantos e 8.816 versos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Os_Lus%C3%ADadas",
+    "https://en.wikipedia.org/wiki/Os_Lus%C3%ADadas"
+   ]
+  },
+  {
+   "id": "n-d3f6712426",
+   "tema": "cultura",
+   "pergunta": "Sonetos de Shakespeare publicados em 1609",
+   "unidade": "sonetos",
+   "resposta": 154,
+   "curiosidade": "Saíram todos juntos, num só livro.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Sonetos_de_Shakespeare",
+    "https://en.wikipedia.org/wiki/Shakespeare%27s_sonnets"
+   ]
+  },
+  {
+   "id": "n-c3e0d7cbb3",
+   "tema": "cultura",
+   "pergunta": "Cantos da Divina Comédia, de Dante",
+   "unidade": "cantos",
+   "resposta": 100,
+   "curiosidade": "Um deles é o de introdução, que costuma ser contado no Inferno.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Divina_Com%C3%A9dia",
+    "https://en.wikipedia.org/wiki/Divine_Comedy"
+   ]
+  },
+  {
+   "id": "n-df11b76616",
+   "tema": "cultura",
+   "pergunta": "Episódios da série Friends",
+   "unidade": "episódios",
+   "resposta": 236,
+   "curiosidade": "A série foi ao ar de 1994 a 2004.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Friends",
+    "https://en.wikipedia.org/wiki/Friends"
+   ]
+  },
+  {
+   "id": "n-33e98974f7",
+   "tema": "cultura",
+   "pergunta": "Oscars ganhos por Walt Disney",
+   "unidade": "prêmios",
+   "resposta": 22,
+   "curiosidade": "Foram 59 indicações. Os dois números são recordes.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Walt_Disney",
+    "https://en.wikipedia.org/wiki/Walt_Disney"
+   ]
+  },
+  {
+   "id": "n-3de40eeb82",
+   "tema": "cultura",
+   "pergunta": "Duração prevista da apresentação de uma obra de John Cage num órgão da Alemanha",
+   "unidade": "anos",
+   "resposta": 639,
+   "curiosidade": "Começou em 2001, na igreja de Halberstadt, e deve terminar em 2640.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Organ%C2%B2/ASLSP",
+    "https://en.wikipedia.org/wiki/As_Slow_as_Possible"
+   ]
+  },
+  {
+   "id": "n-c2c70b4ffd",
+   "tema": "cultura",
+   "pergunta": "Letras do alfabeto russo",
+   "unidade": "letras",
+   "resposta": 33,
+   "curiosidade": "Vinte delas são consoantes.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Alfabeto_russo",
+    "https://en.wikipedia.org/wiki/Russian_alphabet"
+   ]
+  },
+  {
+   "id": "n-940a86a8a9",
+   "tema": "cultura",
+   "pergunta": "Tempo que Michelangelo levou para pintar o teto da Capela Sistina",
+   "unidade": "anos",
+   "resposta": 4,
+   "curiosidade": "Os afrescos são de 1508 a 1512.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Capela_Sistina",
+    "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling"
+   ]
+  },
+  {
+   "id": "n-26f83caa15",
+   "tema": "espaco",
+   "pergunta": "Duração do ano de Netuno",
+   "unidade": "anos terrestres",
+   "resposta": 165,
+   "curiosidade": "São 164,79 anos para uma volta em torno do Sol.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Netuno_%28planeta%29",
+    "https://en.wikipedia.org/wiki/Neptune"
+   ]
+  },
+  {
+   "id": "n-ad95e2ca6f",
+   "tema": "espaco",
+   "pergunta": "Duração do ano de Plutão",
+   "unidade": "anos terrestres",
+   "resposta": 248,
+   "curiosidade": "Ele só vai completar a primeira volta desde que foi descoberto em 2178.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Plut%C3%A3o",
+    "https://en.wikipedia.org/wiki/Pluto"
+   ]
+  },
+  {
+   "id": "n-1b2c40e61f",
+   "tema": "espaco",
+   "pergunta": "Duração do ano de Mercúrio",
+   "unidade": "dias terrestres",
+   "resposta": 88,
+   "curiosidade": "É o menor planeta do Sistema Solar e o mais próximo do Sol.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Merc%C3%BArio_%28planeta%29",
+    "https://en.wikipedia.org/wiki/Mercury_%28planet%29"
+   ]
+  },
+  {
+   "id": "n-8366a1f9e9",
+   "tema": "espaco",
+   "pergunta": "Duração do dia em Júpiter",
+   "unidade": "horas",
+   "resposta": 10,
+   "curiosidade": "É a rotação mais rápida entre os planetas. Dura um pouco menos de 10 horas.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/J%C3%BApiter_%28planeta%29",
+    "https://en.wikipedia.org/wiki/Jupiter"
+   ]
+  },
+  {
+   "id": "n-a0ef87045b",
+   "tema": "espaco",
+   "pergunta": "Duração da primeira viagem de um humano ao espaço",
+   "unidade": "minutos",
+   "resposta": 108,
+   "curiosidade": "O soviético Iuri Gagarin deu uma volta na Terra.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Iuri_Gagarin",
+    "https://en.wikipedia.org/wiki/Yuri_Gagarin"
+   ]
+  },
+  {
+   "id": "n-9ae436bc31",
+   "tema": "espaco",
+   "pergunta": "Peso total das amostras trazidas da Lua pelas missões Apollo",
+   "unidade": "kg",
+   "resposta": 382,
+   "curiosidade": "Vieram de seis excursões, a maior parte das missões 15, 16 e 17.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Rocha_lunar",
+    "https://en.wikipedia.org/wiki/Moon_rock"
+   ]
+  },
+  {
+   "id": "n-c5451aabf1",
+   "tema": "espaco",
+   "pergunta": "Tempo que a Estação Espacial leva para dar uma volta na Terra",
+   "unidade": "minutos",
+   "resposta": 92,
+   "curiosidade": "Ela dá mais de 15 voltas por dia.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Espacial_Internacional",
+    "https://en.wikipedia.org/wiki/International_Space_Station"
+   ]
+  },
+  {
+   "id": "n-841181676f",
+   "tema": "ciencia",
+   "pergunta": "Elementos da tabela periódica",
+   "unidade": "elementos",
+   "resposta": 118,
+   "curiosidade": "A primeira versão de Mendeleev, de 1869, tinha 63.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Tabela_peri%C3%B3dica",
+    "https://en.wikipedia.org/wiki/Periodic_table"
+   ]
+  },
+  {
+   "id": "n-66180d0a80",
+   "tema": "ciencia",
+   "pergunta": "Velocidade da luz no vácuo",
+   "unidade": "km/s",
+   "resposta": 299792,
+   "curiosidade": "O valor exato é 299.792.458 metros por segundo.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Velocidade_da_luz",
+    "https://en.wikipedia.org/wiki/Speed_of_light"
+   ]
+  },
+  {
+   "id": "n-5edd1e10e3",
+   "tema": "ciencia",
+   "pergunta": "Profundidade do buraco mais fundo já perfurado na Terra em busca de ciência",
+   "unidade": "m",
+   "resposta": 12262,
+   "curiosidade": "É o poço de Kola, na Rússia, que chegou a essa marca em 1989.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Po%C3%A7o_Superprofundo_de_Kola",
+    "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+   ]
+  },
+  {
+   "id": "n-9aa39b8019",
+   "tema": "ciencia",
+   "pergunta": "Duração do primeiro voo dos irmãos Wright",
+   "unidade": "segundos",
+   "resposta": 12,
+   "curiosidade": "Orville percorreu 37 m, em 17 de dezembro de 1903.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Irm%C3%A3os_Wright",
+    "https://en.wikipedia.org/wiki/Wright_brothers"
+   ]
+  },
+  {
+   "id": "n-54b7a3afc0",
+   "tema": "ciencia",
+   "pergunta": "Tempo de voo do avião SR-71 de Nova York a Londres, no recorde de 1974",
+   "unidade": "minutos",
+   "resposta": 115,
+   "curiosidade": "Foi 1 hora, 54 minutos e 56 segundos.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+    "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+   ]
+  },
+  {
+   "id": "n-5127bfc5bf",
+   "tema": "corpo",
+   "pergunta": "Idade da pessoa mais velha já confirmada",
+   "unidade": "anos",
+   "resposta": 122,
+   "curiosidade": "A francesa Jeanne Calment viveu 122 anos e 164 dias.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Jeanne_Calment",
+    "https://en.wikipedia.org/wiki/Jeanne_Calment"
+   ]
+  },
+  {
+   "id": "n-15bb59fee7",
+   "tema": "corpo",
+   "pergunta": "Altura do homem mais alto já registrado",
+   "unidade": "cm",
+   "resposta": 272,
+   "curiosidade": "O americano Robert Wadlow morreu aos 22 anos e pesava 199 kg.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Robert_Wadlow",
+    "https://en.wikipedia.org/wiki/Robert_Wadlow"
+   ]
+  },
+  {
+   "id": "n-80450995f3",
+   "tema": "corpo",
+   "pergunta": "Ossos de um bebê ao nascer",
+   "unidade": "ossos",
+   "resposta": 270,
+   "curiosidade": "É um número aproximado. Alguns se fundem, e o adulto fica com 206.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Esqueleto_humano",
+    "https://en.wikipedia.org/wiki/Human_skeleton"
+   ]
+  },
+  {
+   "id": "n-23e0d6ea0e",
+   "tema": "corpo",
+   "pergunta": "Gotículas que um espirro pode soltar",
+   "unidade": "gotículas",
+   "resposta": 40000,
+   "curiosidade": "Elas medem de 0,5 a 5 micrômetros.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Espirro",
+    "https://en.wikipedia.org/wiki/Sneeze"
+   ]
+  },
+  {
+   "id": "n-bae0657d47",
+   "tema": "animais",
+   "pergunta": "Tempo máximo que um proteu, anfíbio cego de cavernas, aguenta sem comer",
+   "unidade": "anos",
+   "resposta": 10,
+   "curiosidade": "Quando falta comida, ele reduz a atividade e o metabolismo.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Proteus_anguinus",
+    "https://en.wikipedia.org/wiki/Olm"
+   ]
+  },
+  {
+   "id": "n-36f77a6a87",
+   "tema": "animais",
+   "pergunta": "Comprimento do espermatozoide da mosca Drosophila bifurca",
+   "unidade": "mm",
+   "resposta": 58,
+   "curiosidade": "É mais de vinte vezes o corpo do macho.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Drosophila",
+    "https://en.wikipedia.org/wiki/Drosophila_bifurca"
+   ]
+  },
+  {
+   "id": "n-eec9cd763c",
+   "tema": "animais",
+   "pergunta": "Vértebras no pescoço de uma girafa",
+   "unidade": "vértebras",
+   "resposta": 7,
+   "curiosidade": "É o mesmo número dos outros mamíferos, inclusive nós.",
+   "fontes": [
+    "https://pt.wikipedia.org/wiki/Girafa",
+    "https://en.wikipedia.org/wiki/Giraffe"
+   ]
+  }
+ ]
+}

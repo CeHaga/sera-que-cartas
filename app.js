@@ -32,7 +32,7 @@
     vCategoria: $("v-categoria"), vDificuldade: $("v-dificuldade"), vPalpite: $("v-palpite"),
     vResposta: $("v-resposta"), vExplicacao: $("v-explicacao"),
     vArtigo: $("v-artigo"), vOrigem: $("v-origem"), vTrecho: $("v-trecho"),
-    palpites: $("palpites"), revelar: $("btn-revelar"), proxima: $("btn-proxima"),
+    palpites: $("palpites"), maisMenos: $("maismenos"), fChute: $("f-chute"), fModo: $("filtro-modo"), revelar: $("btn-revelar"), proxima: $("btn-proxima"),
     fCat: $("filtro-categoria"), fDif: $("filtro-dificuldade"),
     recomecar: $("btn-recomecar"), imprimir: $("btn-imprimir"), folha: $("folha"),
     marcar: $("marcar"), baixar: $("btn-baixar"),
@@ -40,7 +40,8 @@
 
   let baralho = [];
   let vistas = new Set();
-  let filtro = { categoria: "", dificuldade: "" };
+  let filtro = { modo: "", categoria: "", dificuldade: "" };
+  let chute = null;      // número mostrado no modo "mais ou menos"
   let atual = null;      // carta na tela, ou null no fim do baralho
   let revelada = false;
   let marcas = {};       // id da carta -> { marca: "ruim" | "erro", data }
@@ -57,7 +58,8 @@
   }
 
   function noFiltro(c) {
-    return (!filtro.categoria || c.categoria === filtro.categoria) &&
+    return (filtro.modo !== "mais" || typeof c.valor === "number") &&
+           (!filtro.categoria || c.categoria === filtro.categoria) &&
            (!filtro.dificuldade || String(c.dificuldade) === filtro.dificuldade);
   }
   const cartasDoFiltro = () => baralho.filter(noFiltro);
@@ -91,7 +93,31 @@
     el.frente.setAttribute("aria-hidden", String(virada));
     el.verso.setAttribute("aria-hidden", String(!virada));
     el.revelar.disabled = virada || !atual;
-    for (const b of el.palpites.querySelectorAll("button")) b.disabled = virada || !atual;
+    for (const b of document.querySelectorAll(".palpite-btn")) b.disabled = virada || !atual;
+  }
+
+  /* Número errado de propósito, para cima ou para baixo com a mesma chance */
+  function sortearChute(c) {
+    const v = c.valor;
+    const acima = Math.random() < 0.5;
+    if (c.unidade === "%" && acima) return Math.round(v + (100 - v) * (0.3 + Math.random() * 0.5));
+    const n = v * (acima ? 1.25 + Math.random() * 1.25 : 0.4 + Math.random() * 0.4);
+    const casa = Math.pow(10, Math.max(0, Math.floor(Math.log10(n)) - 1));
+    const r = Math.round(n / casa) * casa;
+    if (acima) return r > v ? r : Math.floor(v) + 1;
+    return r < v ? Math.max(1, r) : Math.ceil(v) - 1;
+  }
+  const comUnidade = (n, c) => n.toLocaleString("pt-BR") + (c.unidade === "%" ? "%" : " " + c.unidade);
+
+  function mostrarChute(c) {
+    const ativo = filtro.modo === "mais" && typeof c.valor === "number";
+    chute = ativo ? sortearChute(c) : null;
+    el.maisMenos.hidden = el.fChute.hidden = !ativo;
+    el.fChute.textContent = "";
+    if (!ativo) return;
+    const forte = document.createElement("strong");
+    forte.textContent = comUnidade(chute, c);
+    el.fChute.append("É mais ou menos que", forte);
   }
 
   function rotuloCategoria(c) { return CATEGORIAS[c.categoria] || c.categoria; }
@@ -115,7 +141,8 @@
     el.vPalpite.className = "palpite";
     el.vPalpite.textContent = "";
     el.palpites.hidden = c.tipo !== "verdadeiro_ou_falso";
-    for (const b of el.palpites.querySelectorAll("button")) b.classList.remove("escolhido");
+    mostrarChute(c);
+    for (const b of document.querySelectorAll(".palpite-btn")) b.classList.remove("escolhido");
     el.vTrecho.parentElement.open = false;
     el.revelar.textContent = "Revelar";
     el.proxima.textContent = "Próxima";
@@ -162,7 +189,7 @@
     el.fCategoria.textContent = "Fim do baralho";
     el.fDificuldade.textContent = "";
     el.fPergunta.textContent = mensagem;
-    el.palpites.hidden = true;
+    el.palpites.hidden = el.maisMenos.hidden = el.fChute.hidden = true;
     el.proxima.textContent = "Recomeçar";
     mostrarFace(false);
     gravar(CHAVES.atual, null);
@@ -212,6 +239,16 @@
     mostrarFace(true);
   }
 
+  function revelarLado(lado) {
+    if (!atual || revelada || chute === null) return;
+    const certo = (atual.valor > chute ? "mais" : "menos") === lado;
+    el.vPalpite.hidden = false;
+    el.vPalpite.className = "palpite " + (certo ? "acertou" : "errou");
+    el.vPalpite.textContent = `${certo ? "Você acertou!" : "Dessa vez não."} É ${atual.valor > chute ? "mais" : "menos"} que ${comUnidade(chute, atual)}.`;
+    for (const b of el.maisMenos.querySelectorAll("button")) b.classList.toggle("escolhido", b.dataset.lado === lado);
+    mostrarFace(true);
+  }
+
   function gravarFiltro() { gravar(CHAVES.filtro, filtro); }
 
   function montarFiltros() {
@@ -226,6 +263,8 @@
     }
     if (![...el.fCat.options].some((o) => o.value === filtro.categoria)) filtro.categoria = "";
     if (![...el.fDif.options].some((o) => o.value === filtro.dificuldade)) filtro.dificuldade = "";
+    if (![...el.fModo.options].some((o) => o.value === filtro.modo)) filtro.modo = "";
+    el.fModo.value = filtro.modo;
     el.fCat.value = filtro.categoria;
     el.fDif.value = filtro.dificuldade;
   }
@@ -304,9 +343,13 @@
     const ids = new Set(baralho.map((c) => c.id));
     vistas = new Set((ler(CHAVES.vistas, []) || []).filter((id) => ids.has(id)));
     marcas = ler(CHAVES.marcas, {}) || {};
-    filtro = Object.assign({ categoria: "", dificuldade: "" }, ler(CHAVES.filtro, {}));
+    filtro = Object.assign({ modo: "", categoria: "", dificuldade: "" }, ler(CHAVES.filtro, {}));
     montarFiltros();
 
+    el.fModo.addEventListener("change", () => { filtro.modo = el.fModo.value; gravarFiltro(); sortear(); });
+    for (const b of el.maisMenos.querySelectorAll("button")) {
+      b.addEventListener("click", () => revelarLado(b.dataset.lado));
+    }
     el.fCat.addEventListener("change", () => { filtro.categoria = el.fCat.value; gravarFiltro(); sortear(); });
     el.fDif.addEventListener("change", () => { filtro.dificuldade = el.fDif.value; gravarFiltro(); sortear(); });
     el.revelar.addEventListener("click", () => revelar());

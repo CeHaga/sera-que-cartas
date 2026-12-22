@@ -1,6 +1,6 @@
 /* Será Que?: uma carta por vez, sem repetir até acabar o baralho.
-   Sem framework, sem build. Lê cartas.json (gerado por `seraque baralho`);
-   outro caminho: ?cartas=caminho/arquivo.json na URL. */
+   Sem framework, sem build. Lê cartas.json (gerado por `seraque baralho`) e,
+   para o modo Duvido!, numeros.json (`seraque numeros baralho`); outro caminho: ?cartas=caminho/arquivo.json na URL. */
 (function () {
   "use strict";
 
@@ -22,6 +22,11 @@
     historia: "História",
     palavras_e_nomes: "Palavras e nomes",
   };
+  /* o modo Duvido! tem temas próprios; os de mesmo nome valem nos dois */
+  const TEMAS = {
+    animais: "Animais", brasil: "Brasil", ciencia: "Ciência", corpo: "Corpo humano", cultura: "Cultura",
+    invencoes: "Invenções", paises: "Países",
+  };
   const DIFICULDADES = { 1: "Fácil", 2: "Média", 3: "Difícil" };
 
   const $ = (id) => document.getElementById(id);
@@ -33,12 +38,14 @@
     vResposta: $("v-resposta"), vExplicacao: $("v-explicacao"),
     vArtigo: $("v-artigo"), vOrigem: $("v-origem"), vTrecho: $("v-trecho"),
     palpites: $("palpites"), maisMenos: $("maismenos"), fChute: $("f-chute"), fModo: $("filtro-modo"), revelar: $("btn-revelar"), proxima: $("btn-proxima"),
-    fCat: $("filtro-categoria"), fDif: $("filtro-dificuldade"),
+    fCat: $("filtro-categoria"), fDif: $("filtro-dificuldade"), rotuloDif: $("rotulo-dificuldade"),
     recomecar: $("btn-recomecar"), imprimir: $("btn-imprimir"), folha: $("folha"),
     marcar: $("marcar"), baixar: $("btn-baixar"),
   };
 
-  let baralho = [];
+  let principal = [];    // cartas.json
+  let numeros = [];      // numeros.json, já no formato das outras cartas
+  let baralho = [];      // o do modo atual
   let vistas = new Set();
   let filtro = { modo: "", categoria: "", dificuldade: "" };
   let chute = null;      // número mostrado no modo "mais ou menos"
@@ -60,7 +67,7 @@
   function noFiltro(c) {
     return (filtro.modo !== "mais" || typeof c.valor === "number") &&
            (!filtro.categoria || c.categoria === filtro.categoria) &&
-           (!filtro.dificuldade || String(c.dificuldade) === filtro.dificuldade);
+           (filtro.modo === "duvido" || !filtro.dificuldade || String(c.dificuldade) === filtro.dificuldade);
   }
   const cartasDoFiltro = () => baralho.filter(noFiltro);
   const restantes = () => cartasDoFiltro().filter((c) => !vistas.has(c.id));
@@ -120,8 +127,21 @@
     el.fChute.append("É mais ou menos que", forte);
   }
 
-  function rotuloCategoria(c) { return CATEGORIAS[c.categoria] || c.categoria; }
-  function rotuloDif(c) { return DIFICULDADES[c.dificuldade] || ""; }
+  /* Carta do Duvido! no formato das outras */
+  function deNumero(c) {
+    /* "Gols de Marta" já diz a unidade; "Altura da torre" precisa do (m) */
+    const diz = c.pergunta.toLowerCase().startsWith(c.unidade.toLowerCase());
+    return {
+      id: c.id, tipo: "duvido", categoria: c.tema,
+      pergunta: c.pergunta + (diz ? "" : ` (${c.unidade})`),
+      resposta: c.unidade === "ano" ? String(c.resposta) : comUnidade(c.resposta, c),   // ano não leva ponto de milhar
+      explicacao: c.curiosidade, artigo_url: c.fontes[0], fonte_url: c.fontes[1],
+    };
+  }
+
+  const nomeCategoria = (k) => CATEGORIAS[k] || TEMAS[k] || k;
+  const rotuloCategoria = (c) => nomeCategoria(c.categoria);
+  const rotuloDif = (c) => (DIFICULDADES[c.dificuldade] ? "· " + DIFICULDADES[c.dificuldade] : "");
 
   function mostrarCarta(c) {
     atual = c;
@@ -135,6 +155,9 @@
     el.vExplicacao.textContent = c.explicacao;
     el.vTrecho.textContent = c.trecho_fonte || "";
     el.vTrecho.parentElement.hidden = !c.trecho_fonte;
+    const duvido = c.tipo === "duvido";
+    el.vArtigo.textContent = duvido ? (c.fonte_url ? "Fonte 1" : "Fonte") : "Ver o artigo na Wikipédia";
+    el.vOrigem.textContent = duvido ? "Fonte 2" : "Origem do fato";
     ajustarLink(el.vArtigo, c.artigo_url);
     ajustarLink(el.vOrigem, c.fonte_url);
     el.vPalpite.hidden = true;
@@ -203,7 +226,7 @@
       const n = cartasDoFiltro().length;
       mostrarFim(n
         ? `Você viu as ${n} cartas deste filtro. Toque em Recomeçar para embaralhar de novo.`
-        : "Nenhuma carta com esse filtro. Mude a categoria ou a dificuldade.");
+        : "Nenhuma carta com esse filtro. Mude os filtros.");
       return;
     }
     const c = pool[Math.floor(Math.random() * pool.length)];
@@ -251,22 +274,31 @@
 
   function gravarFiltro() { gravar(CHAVES.filtro, filtro); }
 
-  function montarFiltros() {
+  /* troca o baralho e as categorias conforme o modo */
+  function aplicarModo() {
+    const duvido = filtro.modo === "duvido";
+    baralho = duvido ? numeros : principal;
+    el.rotuloDif.hidden = duvido;
+    while (el.fCat.options.length > 1) el.fCat.remove(1);
     const presentes = new Set(baralho.map((c) => c.categoria));
-    const ordem = Object.keys(CATEGORIAS).filter((k) => presentes.has(k))
-      .concat([...presentes].filter((k) => !(k in CATEGORIAS)));
+    const ordem = [...presentes].sort((a, b) => nomeCategoria(a).localeCompare(nomeCategoria(b), "pt-BR"));
     for (const k of ordem) {
       const o = document.createElement("option");
       o.value = k;
-      o.textContent = CATEGORIAS[k] || k;
+      o.textContent = nomeCategoria(k);
       el.fCat.appendChild(o);
     }
     if (![...el.fCat.options].some((o) => o.value === filtro.categoria)) filtro.categoria = "";
+    el.fCat.value = filtro.categoria;
+  }
+
+  function montarFiltros() {
+    if (!numeros.length) el.fModo.querySelector('[value="duvido"]').remove();
     if (![...el.fDif.options].some((o) => o.value === filtro.dificuldade)) filtro.dificuldade = "";
     if (![...el.fModo.options].some((o) => o.value === filtro.modo)) filtro.modo = "";
     el.fModo.value = filtro.modo;
-    el.fCat.value = filtro.categoria;
     el.fDif.value = filtro.dificuldade;
+    aplicarModo();
   }
 
   /* Folha de impressão: todas as cartas do filtro atual, em grade */
@@ -281,7 +313,7 @@
     for (const c of cartasDoFiltro()) {
       const carta = mk("article", "imp-carta");
       const frente = mk("div", "imp-frente");
-      frente.append(mk("p", "rotulo", `${rotuloCategoria(c)} · ${rotuloDif(c)}`), mk("p", "pergunta", c.pergunta));
+      frente.append(mk("p", "rotulo", `${rotuloCategoria(c)} ${rotuloDif(c)}`), mk("p", "pergunta", c.pergunta));
       const corte = mk("div", "imp-corte");
       corte.append(mk("span", "", "✂ dobre ou corte aqui"));
       const verso = mk("div", "imp-verso");
@@ -291,7 +323,9 @@
       el.folha.appendChild(carta);
     }
     el.folha.appendChild(mk("p", "imp-rodape",
-      "Textos adaptados da Wikipédia, licença CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0/). Será Que?"));
+      "Textos adaptados da Wikipédia, licença CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0/). "
+      + (filtro.modo === "duvido" ? "Dados do Banco Mundial, licença CC BY 4.0 (creativecommons.org/licenses/by/4.0/). " : "")
+      + "Será Que?"));
   }
 
   function imprimir() {
@@ -325,7 +359,16 @@
     el.palpites.hidden = true;
   }
 
+  /* Sem numeros.json, a página segue sem o modo Duvido! */
+  async function lerNumeros() {
+    try {
+      const r = await fetch("numeros.json", { cache: "no-cache" });
+      return r.ok ? (await r.json()).cartas.map(deNumero) : [];
+    } catch (e) { return []; }
+  }
+
   async function iniciar() {
+    const carregando = lerNumeros();
     const params = new URLSearchParams(location.search);
     const caminho = params.get("cartas") || document.body.dataset.cartas || "cartas.json";
     let dados;
@@ -337,16 +380,17 @@
       erroDeCarga(`Não consegui ler ${caminho}. Abra a página por um servidor (comando: seraque servir), não direto do arquivo, e gere as cartas com: seraque baralho.`);
       return;
     }
-    baralho = (Array.isArray(dados) ? dados : dados.cartas || []).filter((c) => c && c.id && c.pergunta && c.resposta);
-    if (!baralho.length) { erroDeCarga("O baralho está vazio."); return; }
+    principal = (Array.isArray(dados) ? dados : dados.cartas || []).filter((c) => c && c.id && c.pergunta && c.resposta);
+    if (!principal.length) { erroDeCarga("O baralho está vazio."); return; }
+    numeros = await carregando;
 
-    const ids = new Set(baralho.map((c) => c.id));
+    const ids = new Set([...principal, ...numeros].map((c) => c.id));
     vistas = new Set((ler(CHAVES.vistas, []) || []).filter((id) => ids.has(id)));
     marcas = ler(CHAVES.marcas, {}) || {};
     filtro = Object.assign({ modo: "", categoria: "", dificuldade: "" }, ler(CHAVES.filtro, {}));
     montarFiltros();
 
-    el.fModo.addEventListener("change", () => { filtro.modo = el.fModo.value; gravarFiltro(); sortear(); });
+    el.fModo.addEventListener("change", () => { filtro.modo = el.fModo.value; aplicarModo(); gravarFiltro(); sortear(); });
     for (const b of el.maisMenos.querySelectorAll("button")) {
       b.addEventListener("click", () => revelarLado(b.dataset.lado));
     }

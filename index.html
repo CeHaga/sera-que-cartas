@@ -12,19 +12,19 @@
 
 <header class="topo">
   <h1>Será Que<span aria-hidden="true">?</span></h1>
-  <a class="outro-jogo" href="duvido.html">Jogar Duvido! em grupo</a>
   <p id="contador" class="contador" aria-live="polite">Carregando…</p>
   <div class="filtros">
     <label class="modo">Modo de jogo
       <select id="filtro-modo">
         <option value="">Perguntas e respostas</option>
         <option value="mais">Mais ou menos (adivinhe o número)</option>
+        <option value="duvido">Duvido!</option>
       </select>
     </label>
     <label>Categoria
       <select id="filtro-categoria"><option value="">Todas</option></select>
     </label>
-    <label>Dificuldade
+    <label id="rotulo-dificuldade">Dificuldade
       <select id="filtro-dificuldade">
         <option value="">Todas</option>
         <option value="1">Fácil</option>
@@ -39,12 +39,12 @@
   <section id="carta" class="carta" aria-label="Carta" tabindex="-1">
     <div class="miolo" id="miolo">
       <div class="face frente" id="frente">
-        <p class="rotulo"><span id="f-categoria"></span> · <span id="f-dificuldade"></span></p>
+        <p class="rotulo"><span id="f-categoria"></span> <span id="f-dificuldade"></span></p>
         <p class="pergunta" id="f-pergunta"></p>
         <p class="chute" id="f-chute" hidden></p>
       </div>
       <div class="face verso" id="verso" aria-hidden="true" inert>
-        <p class="rotulo"><span id="v-categoria"></span> · <span id="v-dificuldade"></span></p>
+        <p class="rotulo"><span id="v-categoria"></span> <span id="v-dificuldade"></span></p>
         <p class="palpite" id="v-palpite" hidden></p>
         <p class="resposta" id="v-resposta"></p>
         <p class="explicacao" id="v-explicacao"></p>
@@ -88,7 +88,10 @@
     reescritos em cartas. Licença
     <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>:
     pode copiar e adaptar citando a fonte e mantendo a mesma licença.
-    Cada carta traz o link do artigo de origem.
+    O modo Duvido! também usa dados do
+    <a href="https://data.worldbank.org/" target="_blank" rel="noopener noreferrer">Banco Mundial</a>
+    (<a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>).
+    Cada carta traz o link da fonte.
     A Wikipédia também erra, e nem toda carta foi conferida numa segunda fonte:
     se achar um erro, marque “Tem erro”.
   </p>

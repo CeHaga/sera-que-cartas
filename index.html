@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Será Que?</title>
+<meta name="description" content="Cartas de curiosidades com resposta surpreendente, a partir de fatos com fonte.">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#carta">Ir para a carta</a>
+
+<header class="topo">
+  <h1>Será Que<span aria-hidden="true">?</span></h1>
+  <p id="contador" class="contador" aria-live="polite">Carregando…</p>
+  <div class="filtros">
+    <label>Categoria
+      <select id="filtro-categoria"><option value="">Todas</option></select>
+    </label>
+    <label>Dificuldade
+      <select id="filtro-dificuldade">
+        <option value="">Todas</option>
+        <option value="1">Fácil</option>
+        <option value="2">Média</option>
+        <option value="3">Difícil</option>
+      </select>
+    </label>
+  </div>
+</header>
+
+<main>
+  <section id="carta" class="carta" aria-label="Carta" tabindex="-1">
+    <div class="miolo" id="miolo">
+      <div class="face frente" id="frente">
+        <p class="rotulo"><span id="f-categoria"></span> · <span id="f-dificuldade"></span></p>
+        <p class="pergunta" id="f-pergunta"></p>
+      </div>
+      <div class="face verso" id="verso" aria-hidden="true" inert>
+        <p class="rotulo"><span id="v-categoria"></span> · <span id="v-dificuldade"></span></p>
+        <p class="palpite" id="v-palpite" hidden></p>
+        <p class="resposta" id="v-resposta"></p>
+        <p class="explicacao" id="v-explicacao"></p>
+        <p class="fonte">
+          <a id="v-artigo" target="_blank" rel="noopener noreferrer">Ver o artigo na Wikipédia</a>
+          <a id="v-origem" target="_blank" rel="noopener noreferrer">Origem do fato</a>
+        </p>
+        <details class="trecho">
+          <summary>Trecho da fonte</summary>
+          <blockquote id="v-trecho"></blockquote>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="acoes">
+    <div class="palpites" id="palpites" hidden>
+      <button type="button" class="botao palpite-btn" data-palpite="Sim">Sim</button>
+      <button type="button" class="botao palpite-btn" data-palpite="Não">Não</button>
+    </div>
+    <div class="principais">
+      <button type="button" class="botao primario" id="btn-revelar">Revelar</button>
+      <button type="button" class="botao" id="btn-proxima">Próxima</button>
+    </div>
+    <div class="marcar" id="marcar" role="group" aria-label="Marcar esta carta para revisão" hidden>
+      <button type="button" class="marca" data-marca="ruim" aria-pressed="false">Carta ruim</button>
+      <button type="button" class="marca" data-marca="erro" aria-pressed="false">Tem erro</button>
+    </div>
+    <p class="dica">Teclas: <kbd>espaço</kbd> revela, <kbd>→</kbd> próxima.</p>
+  </div>
+</main>
+
+<footer class="rodape">
+  <p>
+    Fatos de textos da <a href="https://pt.wikipedia.org/" target="_blank" rel="noopener noreferrer">Wikipédia</a>
+    e da <a href="https://en.wikipedia.org/" target="_blank" rel="noopener noreferrer">Wikipédia em inglês</a>,
+    reescritos em cartas. Licença
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>:
+    pode copiar e adaptar citando a fonte e mantendo a mesma licença.
+    Cada carta traz o link do artigo de origem.
+    A Wikipédia também erra, e nem toda carta foi conferida numa segunda fonte:
+    se achar um erro, marque “Tem erro”.
+  </p>
+  <p class="rodape-botoes">
+    <button type="button" class="botao pequeno" id="btn-recomecar">Recomeçar baralho</button>
+    <button type="button" class="botao pequeno" id="btn-imprimir">Imprimir cartas</button>
+    <button type="button" class="botao pequeno" id="btn-baixar" hidden>Baixar marcações</button>
+  </p>
+</footer>
+
+<section id="folha" class="folha" aria-hidden="true"></section>
+
+<script src="app.js"></script>
+</body>
+</html>

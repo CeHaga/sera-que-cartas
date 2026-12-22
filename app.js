@@ -1,0 +1,333 @@
+/* Será Que?: uma carta por vez, sem repetir até acabar o baralho.
+   Sem framework, sem build. Lê cartas.json (gerado por `seraque baralho`);
+   outro caminho: ?cartas=caminho/arquivo.json na URL. */
+(function () {
+  "use strict";
+
+  const CHAVES = {
+    vistas: "seraque.vistas.v1",
+    filtro: "seraque.filtro.v1",
+    atual: "seraque.atual.v1",
+    marcas: "seraque.marcas.v1",
+  };
+  const CATEGORIAS = {
+    animais_e_plantas: "Animais e plantas",
+    arte_e_cultura: "Arte e cultura",
+    ciencia_e_tecnologia: "Ciência e tecnologia",
+    comida_e_bebida: "Comida e bebida",
+    corpo_e_saude: "Corpo e saúde",
+    espaco: "Espaço",
+    esporte: "Esporte",
+    geografia: "Geografia",
+    historia: "História",
+    palavras_e_nomes: "Palavras e nomes",
+  };
+  const DIFICULDADES = { 1: "Fácil", 2: "Média", 3: "Difícil" };
+
+  const $ = (id) => document.getElementById(id);
+  const el = {
+    contador: $("contador"), carta: $("carta"), miolo: $("miolo"),
+    frente: $("frente"), verso: $("verso"),
+    fCategoria: $("f-categoria"), fDificuldade: $("f-dificuldade"), fPergunta: $("f-pergunta"),
+    vCategoria: $("v-categoria"), vDificuldade: $("v-dificuldade"), vPalpite: $("v-palpite"),
+    vResposta: $("v-resposta"), vExplicacao: $("v-explicacao"),
+    vArtigo: $("v-artigo"), vOrigem: $("v-origem"), vTrecho: $("v-trecho"),
+    palpites: $("palpites"), revelar: $("btn-revelar"), proxima: $("btn-proxima"),
+    fCat: $("filtro-categoria"), fDif: $("filtro-dificuldade"),
+    recomecar: $("btn-recomecar"), imprimir: $("btn-imprimir"), folha: $("folha"),
+    marcar: $("marcar"), baixar: $("btn-baixar"),
+  };
+
+  let baralho = [];
+  let vistas = new Set();
+  let filtro = { categoria: "", dificuldade: "" };
+  let atual = null;      // carta na tela, ou null no fim do baralho
+  let revelada = false;
+  let marcas = {};       // id da carta -> { marca: "ruim" | "erro", data }
+
+  /* localStorage pode estar bloqueado (modo privado): o jogo segue sem guardar. */
+  function ler(chave, padrao) {
+    try {
+      const v = localStorage.getItem(chave);
+      return v === null ? padrao : JSON.parse(v);
+    } catch (e) { return padrao; }
+  }
+  function gravar(chave, valor) {
+    try { localStorage.setItem(chave, JSON.stringify(valor)); } catch (e) { /* segue sem guardar */ }
+  }
+
+  function noFiltro(c) {
+    return (!filtro.categoria || c.categoria === filtro.categoria) &&
+           (!filtro.dificuldade || String(c.dificuldade) === filtro.dificuldade);
+  }
+  const cartasDoFiltro = () => baralho.filter(noFiltro);
+  const restantes = () => cartasDoFiltro().filter((c) => !vistas.has(c.id));
+
+  function urlSegura(u) {
+    return typeof u === "string" && /^https?:\/\//.test(u) ? u : "";
+  }
+  function ajustarLink(a, url) {
+    const ok = urlSegura(url);
+    if (ok) a.href = ok; else a.removeAttribute("href");
+    a.hidden = !ok;
+  }
+
+  function atualizarContador() {
+    const no = cartasDoFiltro();
+    const vistasNo = no.filter((c) => vistas.has(c.id)).length;
+    const total = baralho.length;
+    const vistasTotal = baralho.filter((c) => vistas.has(c.id)).length;
+    let txt = `Vistas: ${vistasNo} de ${no.length}`;
+    if (no.length !== total) txt += ` (${vistasTotal} de ${total} no baralho)`;
+    el.contador.textContent = txt;
+  }
+
+  function mostrarFace(virada) {
+    revelada = virada;
+    el.miolo.classList.toggle("virada", virada);
+    /* a face escondida sai da árvore de acessibilidade e da ordem de tab */
+    el.frente.inert = virada;
+    el.verso.inert = !virada;
+    el.frente.setAttribute("aria-hidden", String(virada));
+    el.verso.setAttribute("aria-hidden", String(!virada));
+    el.revelar.disabled = virada || !atual;
+    for (const b of el.palpites.querySelectorAll("button")) b.disabled = virada || !atual;
+  }
+
+  function rotuloCategoria(c) { return CATEGORIAS[c.categoria] || c.categoria; }
+  function rotuloDif(c) { return DIFICULDADES[c.dificuldade] || ""; }
+
+  function mostrarCarta(c) {
+    atual = c;
+    el.carta.classList.remove("fim");
+    el.carta.dataset.id = c.id;
+    el.carta.dataset.tipo = c.tipo;
+    el.fCategoria.textContent = el.vCategoria.textContent = rotuloCategoria(c);
+    el.fDificuldade.textContent = el.vDificuldade.textContent = rotuloDif(c);
+    el.fPergunta.textContent = c.pergunta;
+    el.vResposta.textContent = c.resposta;
+    el.vExplicacao.textContent = c.explicacao;
+    el.vTrecho.textContent = c.trecho_fonte || "";
+    el.vTrecho.parentElement.hidden = !c.trecho_fonte;
+    ajustarLink(el.vArtigo, c.artigo_url);
+    ajustarLink(el.vOrigem, c.fonte_url);
+    el.vPalpite.hidden = true;
+    el.vPalpite.className = "palpite";
+    el.vPalpite.textContent = "";
+    el.palpites.hidden = c.tipo !== "verdadeiro_ou_falso";
+    for (const b of el.palpites.querySelectorAll("button")) b.classList.remove("escolhido");
+    el.vTrecho.parentElement.open = false;
+    el.revelar.textContent = "Revelar";
+    el.proxima.textContent = "Próxima";
+    mostrarFace(false);
+    atualizarMarcas();
+    atualizarContador();
+  }
+
+  function atualizarMarcas() {
+    const m = atual && marcas[atual.id];
+    el.marcar.hidden = !atual;
+    for (const b of el.marcar.querySelectorAll("button")) {
+      b.setAttribute("aria-pressed", String(Boolean(m) && m.marca === b.dataset.marca));
+    }
+    const n = Object.keys(marcas).length;
+    el.baixar.hidden = !n;
+    el.baixar.textContent = `Baixar marcações (${n})`;
+  }
+
+  function marcar(marca) {
+    if (!atual) return;
+    const m = marcas[atual.id];
+    if (m && m.marca === marca) delete marcas[atual.id];
+    else marcas[atual.id] = { marca, data: new Date().toISOString().slice(0, 10) };
+    gravar(CHAVES.marcas, marcas);
+    atualizarMarcas();
+  }
+
+  /* arquivo lido por `seraque baralho --revisoes` */
+  function baixarMarcas() {
+    const linhas = Object.entries(marcas).map(([id, m]) => JSON.stringify({ id, marca: m.marca, data: m.data }) + "\n");
+    const url = URL.createObjectURL(new Blob(linhas, { type: "application/x-ndjson" }));
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "revisoes.jsonl";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  function mostrarFim(mensagem) {
+    atual = null;
+    delete el.carta.dataset.id;
+    el.carta.classList.add("fim");
+    el.fCategoria.textContent = "Fim do baralho";
+    el.fDificuldade.textContent = "";
+    el.fPergunta.textContent = mensagem;
+    el.palpites.hidden = true;
+    el.proxima.textContent = "Recomeçar";
+    mostrarFace(false);
+    gravar(CHAVES.atual, null);
+    atualizarMarcas();
+    atualizarContador();
+  }
+
+  function sortear() {
+    const pool = restantes();
+    if (!pool.length) {
+      const n = cartasDoFiltro().length;
+      mostrarFim(n
+        ? `Você viu as ${n} cartas deste filtro. Toque em Recomeçar para embaralhar de novo.`
+        : "Nenhuma carta com esse filtro. Mude a categoria ou a dificuldade.");
+      return;
+    }
+    const c = pool[Math.floor(Math.random() * pool.length)];
+    vistas.add(c.id);
+    gravar(CHAVES.vistas, [...vistas]);
+    gravar(CHAVES.atual, c.id);
+    mostrarCarta(c);
+  }
+
+  function recomecar() {
+    /* esquece só as cartas do filtro atual */
+    for (const c of cartasDoFiltro()) vistas.delete(c.id);
+    gravar(CHAVES.vistas, [...vistas]);
+    sortear();
+  }
+
+  function proxima() {
+    if (!atual && !restantes().length && cartasDoFiltro().length) recomecar();
+    else sortear();
+  }
+
+  function revelar(palpite) {
+    if (!atual || revelada) return;
+    if (palpite && atual.tipo === "verdadeiro_ou_falso") {
+      const certo = palpite.toLowerCase() === String(atual.resposta).trim().toLowerCase();
+      el.vPalpite.hidden = false;
+      el.vPalpite.className = "palpite " + (certo ? "acertou" : "errou");
+      el.vPalpite.textContent = certo ? "Você acertou!" : `Você disse “${palpite}”. Dessa vez não.`;
+      for (const b of el.palpites.querySelectorAll("button")) {
+        b.classList.toggle("escolhido", b.dataset.palpite === palpite);
+      }
+    }
+    mostrarFace(true);
+  }
+
+  function gravarFiltro() { gravar(CHAVES.filtro, filtro); }
+
+  function montarFiltros() {
+    const presentes = new Set(baralho.map((c) => c.categoria));
+    const ordem = Object.keys(CATEGORIAS).filter((k) => presentes.has(k))
+      .concat([...presentes].filter((k) => !(k in CATEGORIAS)));
+    for (const k of ordem) {
+      const o = document.createElement("option");
+      o.value = k;
+      o.textContent = CATEGORIAS[k] || k;
+      el.fCat.appendChild(o);
+    }
+    if (![...el.fCat.options].some((o) => o.value === filtro.categoria)) filtro.categoria = "";
+    if (![...el.fDif.options].some((o) => o.value === filtro.dificuldade)) filtro.dificuldade = "";
+    el.fCat.value = filtro.categoria;
+    el.fDif.value = filtro.dificuldade;
+  }
+
+  /* Folha de impressão: todas as cartas do filtro atual, em grade */
+  function montarFolha() {
+    el.folha.textContent = "";
+    const mk = (tag, cls, txt) => {
+      const e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (txt !== undefined) e.textContent = txt;
+      return e;
+    };
+    for (const c of cartasDoFiltro()) {
+      const carta = mk("article", "imp-carta");
+      const frente = mk("div", "imp-frente");
+      frente.append(mk("p", "rotulo", `${rotuloCategoria(c)} · ${rotuloDif(c)}`), mk("p", "pergunta", c.pergunta));
+      const corte = mk("div", "imp-corte");
+      corte.append(mk("span", "", "✂ dobre ou corte aqui"));
+      const verso = mk("div", "imp-verso");
+      verso.append(mk("p", "resposta", c.resposta), mk("p", "explicacao", c.explicacao),
+        mk("p", "imp-fonte", `Fonte: ${urlSegura(c.artigo_url) || urlSegura(c.fonte_url)}`));
+      carta.append(frente, corte, verso);
+      el.folha.appendChild(carta);
+    }
+    el.folha.appendChild(mk("p", "imp-rodape",
+      "Textos adaptados da Wikipédia, licença CC BY-SA 4.0 (creativecommons.org/licenses/by-sa/4.0/). Será Que?"));
+  }
+
+  function imprimir() {
+    montarFolha();
+    window.print();
+  }
+
+  function aoTeclar(ev) {
+    if (ev.ctrlKey || ev.metaKey || ev.altKey) return;
+    const alvo = ev.target;
+    const tag = alvo && alvo.tagName;
+    if (tag === "SELECT" || tag === "INPUT" || tag === "TEXTAREA" || tag === "SUMMARY") return;
+    if (ev.key === "ArrowRight") {
+      ev.preventDefault();
+      proxima();
+    } else if (ev.key === " " || ev.code === "Space") {
+      /* espaço em outro botão ou link faz o que ele diz; no resto, revela */
+      if (tag === "BUTTON" || tag === "A") {
+        if (alvo !== el.revelar) return;
+      }
+      ev.preventDefault();
+      if (!ev.repeat) revelar();
+    }
+  }
+
+  function erroDeCarga(msg) {
+    el.contador.textContent = "Sem cartas";
+    el.fPergunta.textContent = msg;
+    el.revelar.disabled = true;
+    el.proxima.disabled = true;
+    el.palpites.hidden = true;
+  }
+
+  async function iniciar() {
+    const params = new URLSearchParams(location.search);
+    const caminho = params.get("cartas") || document.body.dataset.cartas || "cartas.json";
+    let dados;
+    try {
+      const r = await fetch(caminho, { cache: "no-cache" });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      dados = await r.json();
+    } catch (e) {
+      erroDeCarga(`Não consegui ler ${caminho}. Abra a página por um servidor (comando: seraque servir), não direto do arquivo, e gere as cartas com: seraque baralho.`);
+      return;
+    }
+    baralho = (Array.isArray(dados) ? dados : dados.cartas || []).filter((c) => c && c.id && c.pergunta && c.resposta);
+    if (!baralho.length) { erroDeCarga("O baralho está vazio."); return; }
+
+    const ids = new Set(baralho.map((c) => c.id));
+    vistas = new Set((ler(CHAVES.vistas, []) || []).filter((id) => ids.has(id)));
+    marcas = ler(CHAVES.marcas, {}) || {};
+    filtro = Object.assign({ categoria: "", dificuldade: "" }, ler(CHAVES.filtro, {}));
+    montarFiltros();
+
+    el.fCat.addEventListener("change", () => { filtro.categoria = el.fCat.value; gravarFiltro(); sortear(); });
+    el.fDif.addEventListener("change", () => { filtro.dificuldade = el.fDif.value; gravarFiltro(); sortear(); });
+    el.revelar.addEventListener("click", () => revelar());
+    el.proxima.addEventListener("click", proxima);
+    for (const b of el.palpites.querySelectorAll("button")) {
+      b.addEventListener("click", () => revelar(b.dataset.palpite));
+    }
+    el.recomecar.addEventListener("click", recomecar);
+    el.imprimir.addEventListener("click", imprimir);
+    for (const b of el.marcar.querySelectorAll("button")) {
+      b.addEventListener("click", () => marcar(b.dataset.marca));
+    }
+    el.baixar.addEventListener("click", baixarMarcas);
+    document.addEventListener("keydown", aoTeclar);
+    window.addEventListener("beforeprint", montarFolha);
+
+    /* volta à carta em que estava, se ainda vale para o filtro */
+    const idAtual = ler(CHAVES.atual, null);
+    const c = baralho.find((x) => x.id === idAtual);
+    if (c && noFiltro(c)) { vistas.add(c.id); mostrarCarta(c); } else sortear();
+  }
+
+  iniciar();
+})();
